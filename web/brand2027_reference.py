@@ -24,7 +24,7 @@ ICONS = ('<link rel="icon" href="/assets/brand/favicon.ico" sizes="any">'
 HEAD_FONT = "'Bricolage Grotesque','Be Vietnam Pro',Arial,sans-serif"
 COMMON_CSS = f"""
 :root{{--green-on-white:{LEAF};--deepgreen:{LEAF};--blue:{NAVY}}}
-h1,h2,h3,.btn,.about-h1{{font-family:{HEAD_FONT};font-variation-settings:'opsz' 48;letter-spacing:0!important}}
+h1,h2,h3,.about-h1{{font-family:{HEAD_FONT};font-variation-settings:'opsz' 48;letter-spacing:0!important}}
 h1,h2{{font-weight:800}}
 .btn.primary{{color:{NAVY}!important}}
 .pill,.badge,.about-page .intro-note strong,.about-page .process-no,.about-page .about-overline,
@@ -32,15 +32,26 @@ h1,h2{{font-weight:800}}
 .about-page .about-hero .about-overline{{color:{GREEN}!important}}
 .brand-actions a{{border-bottom-color:{LEAF}!important}}
 .about-page .about-hero{{background:{NAVY}!important}}
-.eyebrow,.section-tag,.hybrid-modes button,.system-motion{{color:{LEAF}}}
-.about-page .about-hero .eyebrow{{color:{GREEN}}}
+.eyebrow,.section-tag,.hybrid-modes button,.system-motion{{color:{LEAF}!important}}
+.about-page .about-hero .eyebrow,.system-explainer .section-tag,.system-explainer .eyebrow{{color:{GREEN}!important}}
+.btn{{font-family:'Be Vietnam Pro',Arial,sans-serif;letter-spacing:0}}
+/* không gradient trang trí: khối phẳng theo bảng màu (giữ lớp phủ ảnh để đọc chữ) */
+.about-page .about-cta,.system-explainer{{background:{NAVY}!important}}
+.brand-section{{background:#F7F8FA!important}}
+.audience-selector{{background:#F7F8FA!important;border-color:#E2E6EE!important}}
+.audience-selector:before,.about-page .hero-visual:before,.journey-card:before{{background:none!important;filter:none!important}}
+.fakechart{{background:#F7F8FA!important}}.fakechart div{{background:{GREEN}!important}}
 """
 # Fallback: Tropical Green text that ends up on a light background is switched to Leaf (guideline contrast rule)
-LEAF_JS = """<script id="brand-2027-contrast">(function(){var G='rgb(0, 203, 110)';
-function lum(c){var m=c.match(/[\\d.]+/g);if(!m||m.length<3)return null;if(m.length>3&&+m[3]===0)return null;
-var f=function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)};return .2126*f(+m[0])+.7152*f(+m[1])+.0722*f(+m[2])}
-function bg(e){while(e&&e.nodeType===1){var s=getComputedStyle(e);if(s.backgroundImage&&s.backgroundImage!=='none'){if(s.backgroundImage.indexOf('url(')>-1)return null;var c=s.backgroundImage.match(/rgba?\\([^)]*\\)/);return c?lum(c[0]):null}var l=lum(s.backgroundColor);if(l!==null)return l;e=e.parentElement}return 1}
-function run(){document.querySelectorAll('body *').forEach(function(e){if(getComputedStyle(e).color===G){var l=bg(e);if(l!==null&&l>.5)e.style.setProperty('color','#007543')}})}
+LEAF_JS = """<script id="brand-2027-contrast">(function(){
+function rgb(c){var m=c&&c.match(/[\\d.]+/g);if(!m||m.length<3)return null;if(m.length>3&&+m[3]===0)return null;return m.map(Number)}
+function lum(m){var f=function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)};return .2126*f(m[0])+.7152*f(m[1])+.0722*f(m[2])}
+function green(m){return m&&m[0]<70&&m[1]>140&&m[2]<150}
+function bgL(e){while(e&&e.nodeType===1){var s=getComputedStyle(e);if(s.backgroundImage&&s.backgroundImage!=='none'){if(s.backgroundImage.indexOf('url(')>-1)return null;var c=rgb((s.backgroundImage.match(/rgba?\\([^)]*\\)/)||[])[0]);return c?lum(c):null}var b=rgb(s.backgroundColor);if(b)return lum(b);e=e.parentElement}return 1}
+function run(){document.querySelectorAll('body *').forEach(function(e){var cs=getComputedStyle(e);
+if(cs.fontFamily.indexOf('Bricolage')===1&&parseFloat(cs.fontSize)<32)e.style.setProperty('font-family',"'Be Vietnam Pro',Arial,sans-serif",'important');
+var bg=rgb(cs.backgroundColor);if(green(bg)&&e.textContent.trim()){e.style.setProperty('background-color','#00CB6E','important');e.style.setProperty('color','#071B49','important');return}
+if(green(rgb(cs.color))){var l=bgL(e);if(l!==null&&l>.5)e.style.setProperty('color','#007543','important');else if(l!==null)e.style.setProperty('color','#00CB6E','important')}})}
 if(document.readyState!=='loading')run();else document.addEventListener('DOMContentLoaded',run);document.addEventListener('click',function(){setTimeout(run,50)})})();</script>"""
 # “Nhà xanh” brochure: map its own palette onto the brand palette
 NHA_XANH_CSS = f"""
@@ -50,6 +61,25 @@ NHA_XANH_CSS = f"""
 
 LOGO_PRIMARY = '<img class="solaron-logo" src="/assets/brand/solaron_Logo_Primary_web.svg" width="2048" height="449" alt="SolarOn" decoding="async">'
 LOGO_REVERSE = '<img class="solaron-logo" src="/assets/brand/solaron_Logo_Reverse_web.svg" width="2048" height="449" alt="SolarOn" decoding="async">'
+
+
+# Nhà xanh: màu chữ gõ cứng → bảng màu thương hiệu (giữ nguyên màu tranh minh hoạ)
+NHA_XANH_MAP = {
+    '#102033': NAVY, '#04260F': NAVY, '#164A33': NAVY, '#D9603B': NAVY, '#C0472A': NAVY,
+    '#3D5A4A': '#3A4660', '#3D4D60': '#3A4660', '#506176': '#3A4660', '#5B6A7C': '#3A4660', '#B8775F': '#3A4660',
+    '#1E9E5A': LEAF, '#7FE0A6': GREEN, '#CFE2D4': '#C9D2E3', '#A9C4B3': '#C9D2E3',
+    '#FFC65C': '#FFC447', '#FBF7EE': '#FFFFFF', '#F5EEE1': '#F7F1E6', '#E8F3E2': '#DDF7EA', '#EAF6E4': '#DDF7EA',
+    'rgba(16,32,51': 'rgba(7,27,73', 'rgba(19,64,47': 'rgba(7,27,73',
+}
+
+
+def remap_styles(page, mapping):
+    def fix(m):
+        css = m.group(0)
+        for a, b in mapping.items():
+            css = re.sub(re.escape(a) + (r'\b' if a.startswith('#') else ''), b, css, flags=re.I)
+        return css
+    return re.sub(r'<style(?![^>]*brand-2027)[^>]*>.*?</style>', fix, page, flags=re.S)
 
 
 def brand_name(text):
@@ -66,9 +96,13 @@ def apply(page, nha_xanh=False):
     page = re.sub(r'<img src="data:image/svg\+xml;base64,[A-Za-z0-9+/=]+" alt="SolarOn" width="150" height="33">',
                   '<img src="/assets/brand/solaron_Logo_Primary_web.svg" alt="SolarOn" width="150" height="33" style="width:150px;height:auto">', page)
     page = re.sub(r'<link rel="(?:shortcut )?icon"[^>]*>', '', page)
+    if nha_xanh:
+        page = remap_styles(page, NHA_XANH_MAP)
     css = COMMON_CSS + (NHA_XANH_CSS if nha_xanh else '')
     page = page.replace('</head>', FONT_LINK + ICONS + f'<style {MARK}>{css}</style></head>', 1)
-    page = page.replace('</body>', LEAF_JS + '</body>', 1)
+    i = page.rfind('</body>')
+    if i > -1:
+        page = page[:i] + LEAF_JS + page[i:]
     return brand_name(page)
 
 

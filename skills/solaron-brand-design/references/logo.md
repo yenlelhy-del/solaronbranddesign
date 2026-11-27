@@ -19,11 +19,13 @@ Logo SolarOn là một **wordmark chữ thường**, nét đậm, dựng từ v�
 
 Icon nút nguồn chỉ dùng một mình khi không đủ chỗ cho cả chữ (avatar, favicon, tem tủ điện) hoặc khi tên SolarOn đã xuất hiện ngay bên cạnh.
 
-### 3.3 Logo kèm dòng mô tả
+### 3.3 Logo đứng một mình và dòng mô tả
 
-Khi logo đứng một mình (người xem không có ngữ cảnh), đặt dòng mô tả **“ĐIỆN MẶT TRỜI · PIN LƯU TRỮ”** bên dưới để người xem hiểu ngay SolarOn làm gì.
+**Mặc định: logo đứng một mình, không kèm dòng mô tả** – kể cả ở bìa tài liệu, danh thiếp, biển, đồng phục, xe, slide và ảnh bìa, vì ở những nơi này tiêu đề, hình ảnh và nội dung xung quanh đã cho người xem biết SolarOn làm gì.
 
-![Logo kèm dòng mô tả](../../../guideline/assets/04_logo_kem_mo_ta.png)
+Dòng mô tả **“ĐIỆN MẶT TRỜI · PIN LƯU TRỮ”** là phiên bản dự phòng: **chỉ dùng khi chủ thương hiệu yêu cầu** cho một ấn phẩm cụ thể. Khi được yêu cầu, dựng đúng quy cách dưới đây.
+
+![Logo kèm dòng mô tả – phiên bản dự phòng, chỉ dùng khi được yêu cầu](../../../guideline/assets/04_logo_kem_mo_ta.png)
 
 **Quy cách:**
 
@@ -32,9 +34,9 @@ Khi logo đứng một mình (người xem không có ngữ cảnh), đặt dòn
 - Khoảng cách từ chân logo tới đỉnh dòng mô tả: khoảng 2/5 chiều cao chữ o.
 - Màu: Steel #3A4660 trên nền sáng; Mist #C9D2E3 trên nền tối; cùng màu logo khi dùng bản một màu.
 
-**Dùng khi:** bìa tài liệu, danh thiếp, biển công trình, đồng phục, slide mở đầu, ảnh bìa Zalo và Facebook.
+**Chỉ dùng khi:** chủ thương hiệu yêu cầu cho ấn phẩm đó. Không tự thêm dòng mô tả vì “thấy trống” hay “cho rõ nghĩa”.
 
-**Bỏ dòng mô tả khi:** logo rộng dưới 160 px hoặc 35 mm; đầu trang website; chân bài social; avatar.
+**Không bao giờ dùng khi:** logo rộng dưới 160 px hoặc 35 mm; đầu trang website; chân bài social; avatar.
 
 **Không được:** đổi câu, tách thành hai dòng, đặt dòng mô tả bên phải logo, đổi font.
 
@@ -68,7 +70,7 @@ Quanh logo luôn chừa trống tối thiểu **1 X** (bằng chiều cao chữ 
 |---|---|
 | Logo trên màn hình | 96 px chiều ngang |
 | Logo khi in | 25 mm chiều ngang |
-| Logo kèm dòng mô tả | 160 px hoặc 35 mm |
+| Logo kèm dòng mô tả (khi được yêu cầu) | 160 px hoặc 35 mm |
 | Icon trên màn hình | 16 px (favicon) |
 | Icon khi in | 6 mm |
 
@@ -109,7 +111,7 @@ solaron_Logo_Pack/
 ├── README.txt
 ├── 01_Logo/              logo chữ solaron
 │   ├── SVG/  PDF/  EPS/  PNG/
-├── 02_Logo_kem_mo_ta/    logo + “ĐIỆN MẶT TRỜI · PIN LƯU TRỮ” (chữ đã chuyển thành nét)
+├── 02_Logo_kem_mo_ta/    logo + “ĐIỆN MẶT TRỜI · PIN LƯU TRỮ” – chỉ dùng khi chủ thương hiệu yêu cầu
 │   ├── SVG/  PDF/  EPS/  PNG/
 └── 03_Icon/              icon nút nguồn, avatar
     ├── SVG/  PDF/  EPS/  PNG/
@@ -137,5 +139,5 @@ Mọi file PNG có **nền trong suốt**, đã cắt sát kèm lề an toàn 4%
 - Chọn nhanh: nền sáng → Primary · nền Navy/tối → Reverse · trên ảnh → White · in một màu → Navy/Black · avatar, favicon → Icon_Avatar.
 - **Trình bày phương án logo** (khi đề xuất chỉnh sửa): luôn vẽ 4 dòng kẻ ngang mảnh có nhãn – baseline, x-height, đỉnh vạch nguồn, đỉnh chữ l – để người duyệt kiểm tra vạch nguồn ≤ ~1,19 X.
 - **Trên nền Sun Gold**: đặt logo Primary trong nhãn trắng bo tròn (pill), lề trong ≈ 0,6 X; tối đa **một** pill trong khung. Không dùng logo Navy một màu trên vàng (trừ in một màu).
-- **Logo đứng một mình** (bìa, danh thiếp, biển, slide mở đầu, cover Zalo/Facebook) → dùng Lockup có dòng mô tả. Đầu trang web, chân bài social, avatar → không dòng mô tả.
+- **Mặc định không dùng dòng mô tả** ở mọi nơi (bìa, danh thiếp, biển, slide, cover Zalo/Facebook, web, social). File `solaron_Lockup_*` chỉ dùng khi chủ thương hiệu yêu cầu cho ấn phẩm cụ thể.
 - Không bao giờ dùng logo chữ hoa cũ (SOLARON) song song – thay hết.

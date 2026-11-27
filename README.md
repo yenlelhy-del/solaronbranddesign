@@ -2,7 +2,7 @@
 
 Nguồn chuẩn duy nhất cho nhận diện thương hiệu **SolarOn** (điện mặt trời · pin lưu trữ): nguyên tắc, file gốc, token và skill thiết kế cho đội marketing, agency và AI agent.
 
-> Bản chốt: [`guideline/SolarOn_Brand_Guideline_Manual_2027.pdf`](guideline/SolarOn_Brand_Guideline_Manual_2027.pdf) – v1.0, 11/2026.
+> Bản chốt: [`guideline/SolarOn_Brand_Guideline_Manual_2027.pdf`](guideline/SolarOn_Brand_Guideline_Manual_2027.pdf) (khổ dọc) và [`..._ngang.pdf`](guideline/SolarOn_Brand_Guideline_Manual_2027_ngang.pdf) (khổ ngang) – v1.1, 11/2026.
 > Khi có chỗ khác nhau, PDF là bản thắng. Trường hợp không có trong guideline: hỏi người duyệt thương hiệu, không tự đặt quy tắc.
 
 ## Có gì trong repo
@@ -33,7 +33,7 @@ python3 skills/solaron-brand-design/scripts/power_ring.py 960 840 190 '#12306E'
 ## Bảng tra nhanh
 
 - **Logo:** chữ thường `solaron`, chữ o thứ hai là nút nguồn. Văn bản viết **SolarOn**.
-- **Dòng mô tả:** ĐIỆN MẶT TRỜI · PIN LƯU TRỮ
+- **Dòng mô tả:** ĐIỆN MẶT TRỜI · PIN LƯU TRỮ – mặc định không dùng, logo đứng một mình; chỉ thêm khi chủ thương hiệu yêu cầu
 - **Màu:** Deep Navy `#071B49` · Tropical Green `#00CB6E` · Cloud `#F7F8FA` · Steel `#3A4660` · Line `#E2E6EE` · Midnight `#030D26` · Leaf `#007543` · Mint `#DDF7EA` · Sky `#CFE8FF` · Sand `#F7F1E6` · Sun Gold `#FFC447` · Mist `#C9D2E3`
 - **Font:** Bricolage Grotesque (tiêu đề, số; từ 32 px, opsz 48, không khép chữ) · Be Vietnam Pro (nội dung, nhãn, mọi chữ nhỏ)
 - **Liên hệ:** Hotline 056 395 9999 · solaron.vn (không ghi Zalo)

@@ -31,7 +31,7 @@
 | Nút phụ | Viền Navy 2 px; nút tối nền Navy chữ trắng (Hotline) |
 | Lưới | Rộng tối đa 1440 px; lề 80 px máy tính, 20 px điện thoại |
 | Nền khối | Trắng và Cloud xen kẽ; Navy cho khối nhấn; tối đa một khối Sun Gold mỗi trang |
-| Zalo OA | Avatar icon nút nguồn; ảnh bìa nền Navy, logo kèm dòng mô tả bản nền tối |
+| Zalo OA | Avatar icon nút nguồn; ảnh bìa nền Navy, logo bản nền tối |
 
 **Không được:** chữ trắng trên nút xanh (2,2 : 1); chữ Tropical Green trên nền trắng (dùng Leaf); hai nút chính trong một khối; form tick sẵn; ghi “Zalo” cạnh số hotline.
 

@@ -5,7 +5,7 @@ description: Thiết kế mọi ấn phẩm SolarOn đúng Brand Guideline 2027 
 
 # SolarOn – Brand Design Skill (Guideline 2027 v1.0)
 
-Bản chốt: `guideline/SolarOn_Brand_Guideline_Manual_2027.pdf` (gốc repo). Khi skill và PDF khác nhau, **PDF thắng**.
+Bản chốt: `guideline/SolarOn_Brand_Guideline_Manual_2027.pdf` (v1.1, khổ dọc) và `..._ngang.pdf` (khổ ngang) ở gốc repo. Khi skill và PDF khác nhau, **PDF thắng**.
 Trường hợp guideline không nói tới: **không tự đặt quy tắc mới** – hỏi người duyệt thương hiệu.
 
 ## Quy trình làm một ấn phẩm
@@ -33,7 +33,7 @@ Trường hợp guideline không nói tới: **không tự đặt quy tắc mớ
 
 1. **Logo luôn là chữ thường `solaron`** (file gốc). Trong văn bản viết **SolarOn** – không SOLARON, Solaron, Solar On.
 2. Chữ **o thứ hai là nút nguồn**. Vạch nguồn chỉ **bằng hoặc nhỉnh hơn x-height** (1,19 X), không bao giờ cao bằng chữ l. Mọi bản trình bày phương án logo phải kèm **dòng kẻ chiều cao** (đỉnh l, đỉnh vạch, x-height, baseline).
-3. Dòng mô tả duy nhất: **ĐIỆN MẶT TRỜI · PIN LƯU TRỮ** – một dòng, dưới logo, rộng đúng bằng logo.
+3. **Logo đứng một mình, không kèm dòng mô tả** – kể cả bìa, danh thiếp, biển, đồng phục, slide, ảnh bìa. Dòng mô tả **ĐIỆN MẶT TRỜI · PIN LƯU TRỮ** chỉ dùng khi **chủ thương hiệu yêu cầu** cho ấn phẩm đó (một dòng, dưới logo, rộng đúng bằng logo). Không tự thêm.
 4. Liên hệ: **“Hotline 056 395 9999”** – không bao giờ ghi “Zalo” cạnh số.
 5. **Tropical Green #00CB6E không làm chữ trên nền sáng** → dùng Leaf #007543. Nút xanh thì **chữ Navy**, không chữ trắng.
 6. **Không gradient, đổ bóng, ánh kim, phát sáng** trên logo, nền, khối hero.

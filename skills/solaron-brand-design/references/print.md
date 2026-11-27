@@ -12,9 +12,9 @@
 
 | Điểm chạm | Phiên bản logo | Quy định |
 |---|---|---|
-| Biển công trình | Logo kèm mô tả, bản nền tối trên bảng Navy | Logo chiếm khoảng 40% bề ngang; “Hotline 056 395 9999” màu xanh lá |
-| Đồng phục | Áo Navy: bản nền tối; áo trắng: màu chính | Ngực trái rộng 7–9 cm; lưng áo 24–28 cm (có thể kèm mô tả) |
-| Xe | Bản nền tối hoặc icon | Logo kèm mô tả ở thân xe khi rộng trên 35 mm |
+| Biển công trình | Logo bản nền tối trên bảng Navy | Logo chiếm khoảng 40% bề ngang; “Hotline 056 395 9999” màu xanh lá |
+| Đồng phục | Áo Navy: bản nền tối; áo trắng: màu chính | Ngực trái rộng 7–9 cm; lưng áo 24–28 cm |
+| Xe | Bản nền tối hoặc icon | Logo bản nền tối ở thân xe |
 | Tem tủ điện | Icon nút nguồn | Tối thiểu 20 mm; kèm hotline |
 
 ![Biển công trình](../../../guideline/assets/20_bien_cong_trinh.png)
@@ -29,7 +29,7 @@
 
 **Danh thiếp 90 × 54 mm:**
 
-- Mặt trước nền Navy: logo kèm dòng mô tả bản nền tối, căn giữa; vòng nút nguồn Navy nhạt cắt mép góc dưới phải.
+- Mặt trước nền Navy: logo bản nền tối, căn giữa, không dòng mô tả; vòng nút nguồn Navy nhạt cắt mép góc dưới phải.
 - Mặt sau nền trắng: logo màu chính; họ tên Bricolage; chức danh và liên hệ Be Vietnam Pro.
 
 **Chữ ký email:** họ tên, chức danh, logo PNG cao 44 px, hotline, website. Không ảnh nền, không câu trích dẫn, không nhiều màu.

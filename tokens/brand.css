@@ -1,0 +1,59 @@
+/* SolarOn Brand Guideline 2027 – CSS tokens & base rules (v1.0)
+   Nạp font:
+   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700..800&display=swap" rel="stylesheet">
+*/
+:root {
+  /* màu chính */
+  --so-navy: #071B49;
+  --so-green: #00CB6E;      /* chỉ làm CHỮ trên nền tối; làm nền nút được (chữ Navy) */
+  --so-white: #FFFFFF;
+  --so-cloud: #F7F8FA;
+  --so-steel: #3A4660;
+  --so-line: #E2E6EE;
+  /* màu phụ */
+  --so-midnight: #030D26;
+  --so-leaf: #007543;       /* chữ/link xanh trên nền sáng */
+  --so-mint: #DDF7EA;
+  --so-sky: #CFE8FF;
+  --so-sand: #F7F1E6;
+  --so-gold: #FFC447;       /* 1 con số / 1 ưu đãi; chữ trên nó chỉ Navy */
+  --so-mist: #C9D2E3;
+  --so-navy-light: #12306E;
+
+  --so-font-display: 'Bricolage Grotesque', 'Be Vietnam Pro', Arial, sans-serif;
+  --so-font-text: 'Be Vietnam Pro', Arial, sans-serif;
+  --so-radius-card: 24px;
+  --so-max: 1440px;
+}
+
+body { font-family: var(--so-font-text); color: var(--so-steel); line-height: 1.55; }
+
+/* Bricolage: chỉ từ 32px, opsz 48, KHÔNG khép chữ, KHÔNG nghiêng */
+h1, h2, .so-display, .so-number {
+  font-family: var(--so-font-display);
+  font-variation-settings: 'opsz' 48;
+  letter-spacing: 0;
+  font-style: normal;
+  color: var(--so-navy);
+}
+h1, .so-display { font-weight: 800; line-height: 1.1; font-size: clamp(36px, 5vw, 72px); }
+h2 { font-weight: 800; font-size: clamp(32px, 3.4vw, 48px); line-height: 1.15; }
+h3 { font-family: var(--so-font-text); font-weight: 700; } /* < 32px → Be Vietnam Pro */
+
+.so-label { font: 600 13px/1.3 var(--so-font-text); text-transform: uppercase; letter-spacing: .1em; color: var(--so-leaf); }
+.so-dark .so-label { color: var(--so-green); }
+
+a { color: var(--so-leaf); }
+.so-dark a { color: var(--so-green); }
+
+/* Nút: chính = nền xanh, chữ Navy; phụ = viền Navy 2px; tối = nền Navy chữ trắng (Hotline) */
+.so-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px;
+  font: 700 16px/1 var(--so-font-text); text-decoration: none; border: 2px solid transparent; }
+.so-btn--primary { background: var(--so-green); color: var(--so-navy); }
+.so-btn--secondary { background: transparent; color: var(--so-navy); border-color: var(--so-navy); }
+.so-btn--dark { background: var(--so-navy); color: #fff; }
+
+.so-dark { background: var(--so-navy); color: #fff; }
+.so-dark h1, .so-dark h2 { color: #fff; }
+.so-card { background: #fff; border: 1px solid var(--so-line); border-radius: var(--so-radius-card); }
+.so-gold-mark { background: linear-gradient(transparent 55%, var(--so-gold) 55%); } /* vệt bút dạ sau nửa dưới con số – được phép, không phải gradient trang trí */

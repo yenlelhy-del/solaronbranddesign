@@ -1,0 +1,57 @@
+---
+name: solaron-brand-design
+description: Thiết kế mọi ấn phẩm SolarOn đúng Brand Guideline 2027 – logo chữ thường solaron, màu, font Bricolage/Be Vietnam Pro, social, video, website, landing page, in ấn. Dùng khi làm hoặc duyệt bất kỳ thiết kế, nội dung, trang web nào mang thương hiệu SolarOn.
+---
+
+# SolarOn – Brand Design Skill (Guideline 2027 v1.0)
+
+Bản chốt: `guideline/SolarOn_Brand_Guideline_Manual_2027.pdf` (gốc repo). Khi skill và PDF khác nhau, **PDF thắng**.
+Trường hợp guideline không nói tới: **không tự đặt quy tắc mới** – hỏi người duyệt thương hiệu.
+
+## Quy trình làm một ấn phẩm
+
+1. Xác định loại ấn phẩm → mở đúng file trong `references/` (bảng dưới).
+2. Lấy logo, icon, vòng nút nguồn **chỉ từ `assets/`** (hoặc `/logo` ở gốc repo). Không vẽ lại, không gõ logo bằng font.
+3. Dựng theo khuôn + token (`/tokens/tokens.json`, `/tokens/brand.css`).
+4. Chạy `scripts/brand_lint.py <file>` (HTML/CSS/SVG/MD) và `scripts/contrast_check.py` cho các cặp màu mới.
+5. Xuất ảnh ra và **soi ở cỡ thật**: dấu ư, ơ, ẫ, ổ, ể; mép logo; tương phản.
+6. Soát checklist 9 điểm (`references/checklist.md`) trước khi gửi duyệt.
+
+| Làm gì | Đọc |
+|---|---|
+| Logo, dòng mô tả, icon, khoảng trống, kích thước | `references/logo.md` |
+| Màu, tỷ lệ, cặp chữ–nền | `references/color.md` |
+| Font, cỡ chữ, dấu tiếng Việt | `references/typography.md` |
+| Vòng nút nguồn, vệt bút dạ, nhãn trắng; ảnh | `references/graphics-imagery.md` |
+| Bài social, story, carousel, thumbnail YouTube, Shorts/Reels | `references/social-video.md` |
+| Website, landing page, email, Zalo OA | `references/web.md` |
+| Danh thiếp, báo giá, biển công trình, đồng phục, xe, tem | `references/print.md` |
+| Viết chữ: giọng văn, số, giá, tên thương hiệu | `references/voice-copy.md` |
+| Checklist duyệt | `references/checklist.md` |
+
+## 12 luật cứng (không ngoại lệ)
+
+1. **Logo luôn là chữ thường `solaron`** (file gốc). Trong văn bản viết **SolarOn** – không SOLARON, Solaron, Solar On.
+2. Chữ **o thứ hai là nút nguồn**. Vạch nguồn chỉ **bằng hoặc nhỉnh hơn x-height** (1,19 X), không bao giờ cao bằng chữ l. Mọi bản trình bày phương án logo phải kèm **dòng kẻ chiều cao** (đỉnh l, đỉnh vạch, x-height, baseline).
+3. Dòng mô tả duy nhất: **ĐIỆN MẶT TRỜI · PIN LƯU TRỮ** – một dòng, dưới logo, rộng đúng bằng logo.
+4. Liên hệ: **“Hotline 056 395 9999”** – không bao giờ ghi “Zalo” cạnh số.
+5. **Tropical Green #00CB6E không làm chữ trên nền sáng** → dùng Leaf #007543. Nút xanh thì **chữ Navy**, không chữ trắng.
+6. **Không gradient, đổ bóng, ánh kim, phát sáng** trên logo, nền, khối hero.
+7. **Sun Gold #FFC447** chỉ cho **một** con số hoặc **một** ưu đãi, < 10% diện tích, chữ trên nó chỉ Navy. Trên nền Sun Gold: logo màu chính trong **nhãn trắng bo tròn**, **tối đa một nhãn tròn mỗi khung**.
+8. **Bricolage Grotesque (opsz 48) chỉ từ 32 px / 18 pt**, khoảng chữ mặc định (không khép), không nghiêng. Nhỏ hơn → **Be Vietnam Pro**. Không dùng font nào khác (không Plus Jakarta, không Fraunces…).
+9. **Vòng nút nguồn phải là đúng glyph chữ o của logo** (`assets/supergraphic/`), tối đa một lần mỗi bài, cắt mép, không đè chữ.
+10. **Không vẽ nút giả** (nút bấm, thanh trượt) trên ảnh tĩnh.
+11. **Ảnh**: ảnh thật trước. Ảnh AI chỉ cho bài kiến thức chung, ghi “ảnh minh hoạ” – **không** cho công trình, câu nói khách, báo giá. Ảnh hãng (FoxESS, Growatt) **ghi nơi chụp**, không nhận là công trình SolarOn.
+12. **Số nào cũng có nguồn**: giá thiết bị = “giá niêm yết, đã gồm VAT”; vật tư, lắp đặt, tiết kiệm = “ước tính” (kèm quy mô hệ); chính sách ghi tên văn bản.
+
+## Chất lượng đầu ra
+
+- Logo, icon: **vector** (SVG/PDF/EPS). PNG chỉ từ bộ gốc (1000/3000/6000 px).
+- Ảnh in: tối thiểu ~300 dpi ở khổ thật, ưu tiên 600 dpi cho bảng lớn; ảnh social xuất đúng 1080 px trở lên, không upscale ảnh mờ.
+- Font nhúng đủ bộ (file TTF đầy đủ trong `/fonts`), không dùng bản subset làm vỡ dấu.
+
+## Công cụ
+
+- `scripts/brand_lint.py PATH…` – quét HTML/CSS/SVG/MD/TXT tìm vi phạm (SOLARON trong chữ, Zalo, gradient, xanh trên nền sáng, chữ trắng trên nút xanh, khép chữ Bricolage, font lạ, nghiêng tiêu đề).
+- `scripts/contrast_check.py FG BG` – tỷ lệ tương phản WCAG; không tham số = in bảng toàn bộ cặp màu thương hiệu.
+- `scripts/power_ring.py CX CY R COLOR` – xuất `<g>` SVG vòng nút nguồn đúng glyph để chèn vào thiết kế.

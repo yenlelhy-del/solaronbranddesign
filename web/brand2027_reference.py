@@ -1,0 +1,93 @@
+"""Apply the SolarOn Brand Guideline 2027 to every generated page (idempotent).
+
+- New lowercase logo (SVG) in header and footer; legacy PNGs replaced in assets.
+- Favicon set from the power-button icon.
+- Fonts: Bricolage Grotesque (opsz 48) for headings and buttons, Be Vietnam Pro for text.
+- Colour rules: Tropical Green only on dark backgrounds; green text on light backgrounds uses Leaf #007543;
+  primary buttons have Navy text; no gradients on hero blocks.
+- Brand name written “SolarOn” in text (logo stays lowercase).
+"""
+from pathlib import Path
+import re
+import sys
+
+MARK = 'id="brand-2027"'
+LEAF, NAVY, GREEN = '#007543', '#071B49', '#00CB6E'
+
+FONT_LINK = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+             '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" rel="stylesheet">')
+ICONS = ('<link rel="icon" href="/assets/brand/favicon.ico" sizes="any">'
+         '<link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">'
+         '<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">'
+         '<meta name="theme-color" content="#071B49">')
+
+HEAD_FONT = "'Bricolage Grotesque','Be Vietnam Pro',Arial,sans-serif"
+COMMON_CSS = f"""
+:root{{--green-on-white:{LEAF};--deepgreen:{LEAF};--blue:{NAVY}}}
+h1,h2,h3,.btn,.about-h1{{font-family:{HEAD_FONT};font-variation-settings:'opsz' 48;letter-spacing:0!important}}
+h1,h2{{font-weight:800}}
+.btn.primary{{color:{NAVY}!important}}
+.pill,.badge,.about-page .intro-note strong,.about-page .process-no,.about-page .about-overline,
+.brand-eyebrow,.brand-capabilities span,.brand-actions a,.brand-logo-action{{color:{LEAF}!important}}
+.about-page .about-hero .about-overline{{color:{GREEN}!important}}
+.brand-actions a{{border-bottom-color:{LEAF}!important}}
+.about-page .about-hero{{background:{NAVY}!important}}
+.eyebrow,.section-tag,.hybrid-modes button,.system-motion{{color:{LEAF}}}
+.about-page .about-hero .eyebrow{{color:{GREEN}}}
+"""
+# Fallback: Tropical Green text that ends up on a light background is switched to Leaf (guideline contrast rule)
+LEAF_JS = """<script id="brand-2027-contrast">(function(){var G='rgb(0, 203, 110)';
+function lum(c){var m=c.match(/[\\d.]+/g);if(!m||m.length<3)return null;if(m.length>3&&+m[3]===0)return null;
+var f=function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)};return .2126*f(+m[0])+.7152*f(+m[1])+.0722*f(+m[2])}
+function bg(e){while(e&&e.nodeType===1){var s=getComputedStyle(e);if(s.backgroundImage&&s.backgroundImage!=='none'){if(s.backgroundImage.indexOf('url(')>-1)return null;var c=s.backgroundImage.match(/rgba?\\([^)]*\\)/);return c?lum(c[0]):null}var l=lum(s.backgroundColor);if(l!==null)return l;e=e.parentElement}return 1}
+function run(){document.querySelectorAll('body *').forEach(function(e){if(getComputedStyle(e).color===G){var l=bg(e);if(l!==null&&l>.5)e.style.setProperty('color','#007543')}})}
+if(document.readyState!=='loading')run();else document.addEventListener('DOMContentLoaded',run);document.addEventListener('click',function(){setTimeout(run,50)})})();</script>"""
+# “Nhà xanh” brochure: map its own palette onto the brand palette
+NHA_XANH_CSS = f"""
+:root{{--leaf:{LEAF};--forest:{NAVY};--forest2:#030D26;--moss:#3A4660;--bloom:#FFC447;--sun:#FFC447;--sage:#DDF7EA;--sand:#F7F1E6;--bg:#FFFFFF;--ink:{NAVY};--mute:#3A4660;--line:#E2E6EE}}
+.hx .l1{{font-family:{HEAD_FONT}!important;font-style:normal!important;font-weight:800!important;font-variation-settings:'opsz' 48!important;letter-spacing:0!important}}
+"""
+
+LOGO_PRIMARY = '<img class="solaron-logo" src="/assets/brand/solaron_Logo_Primary_web.svg" width="2048" height="449" alt="SolarOn" decoding="async">'
+LOGO_REVERSE = '<img class="solaron-logo" src="/assets/brand/solaron_Logo_Reverse_web.svg" width="2048" height="449" alt="SolarOn" decoding="async">'
+
+
+def brand_name(text):
+    """SOLARON → SolarOn in text, titles and schema; keep file names (SOLARON_…) and lowercase domains."""
+    return re.sub(r'(?<![\w/.-])SOLARON(?![\w])', 'SolarOn', text)
+
+
+def apply(page, nha_xanh=False):
+    if MARK in page:
+        return page
+    page = re.sub(r'<img class="solaron-logo" src="/assets/SOLARON_Primary_2400px\.png"[^>]*>', LOGO_PRIMARY, page)
+    page = re.sub(r'<img class="solaron-logo" src="/assets/SOLARON_White_2400px\(1\)\.png"[^>]*>', LOGO_REVERSE, page)
+    # old uppercase logo embedded as a data URI (Nhà xanh brochure)
+    page = re.sub(r'<img src="data:image/svg\+xml;base64,[A-Za-z0-9+/=]+" alt="SolarOn" width="150" height="33">',
+                  '<img src="/assets/brand/solaron_Logo_Primary_web.svg" alt="SolarOn" width="150" height="33" style="width:150px;height:auto">', page)
+    page = re.sub(r'<link rel="(?:shortcut )?icon"[^>]*>', '', page)
+    css = COMMON_CSS + (NHA_XANH_CSS if nha_xanh else '')
+    page = page.replace('</head>', FONT_LINK + ICONS + f'<style {MARK}>{css}</style></head>', 1)
+    page = page.replace('</body>', LEAF_JS + '</body>', 1)
+    return brand_name(page)
+
+
+def run_all(target):
+    target = Path(target)
+    n = 0
+    for f in target.rglob('*.html'):
+        if '/api/' in str(f):
+            continue
+        s = f.read_text(encoding='utf-8')
+        out = apply(s, nha_xanh=(f.name == 'nha-xanh.html'))
+        if out != s:
+            f.write_text(out, encoding='utf-8')
+            n += 1
+    for f in (target / 'llms.txt', ):
+        if f.exists():
+            f.write_text(brand_name(f.read_text(encoding='utf-8')), encoding='utf-8')
+    return n
+
+
+if __name__ == '__main__':
+    print(run_all(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parents[1] / 'output/SOLARON_SEO_Production'))

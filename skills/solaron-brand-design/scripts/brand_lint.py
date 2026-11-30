@@ -20,9 +20,9 @@ RULES = [
      'Nút xanh phải chữ Navy #071B49 (chữ trắng chỉ 2,2:1).'),
     ('CẢNH BÁO', 'xanh-lam-chu', r'(?<![-\w])color:\s*#00CB6E',
      'Tropical Green làm chữ chỉ được trên nền tối; nền sáng dùng Leaf #007543.'),
-    ('LỖI', 'font-la', r"font-family:[^;]*(Plus Jakarta|Fraunces|Montserrat|Poppins|Roboto|Inter\b)",
-     'Chỉ dùng Bricolage Grotesque và Be Vietnam Pro.'),
-    ('LỖI', 'khep-chu', r'Bricolage[^}]*letter-spacing:\s*-', 'Không khép chữ Bricolage (râu ư, ơ dính chữ sau).'),
+    ('LỖI', 'font-la', r"(font-family[:=]\s*[\"']?[^;\"'>]*|family=)(Bricolage|BricoMid|Plus.Jakarta|Fraunces|Montserrat|Poppins|Roboto|Inter\b)",
+     'Chỉ dùng Be Vietnam Pro (bỏ Bricolage từ v1.2).'),
+    ('LỖI', 'khep-chu', r'letter-spacing:\s*-(0?\.0[2-9]|0?\.[1-9]|[1-9])\d*em', 'Khép chữ tối đa −0,01 em (râu ư, ơ dính chữ sau).'),
     ('LỖI', 'nghieng-tieu-de', r'h[12][^{]*\{[^}]*font-style:\s*italic', 'Không chữ nghiêng cho tiêu đề.'),
     ('LỖI', 'logo-cu', r'SOLARON_(Primary|White)_\d+px', 'Kiểm tra: file logo cũ – đảm bảo đã thay bằng logo chữ thường.'),
     ('LỖI', 'tick-san', r'<input[^>]*type="checkbox"[^>]*\bchecked\b', 'Ô đồng ý liên hệ không được tick sẵn.'),
@@ -43,8 +43,6 @@ def lint(path):
     for m in re.finditer(r'056\s?395\s?9999', s):
         if 'otline' not in s[max(0, m.start() - 160):m.start()]:
             issues.append(('CẢNH BÁO', 'hotline', s.count('\n', 0, m.start()) + 1, m.group(0), 'Số liên hệ nên đi với chữ “Hotline”.'))
-    if re.search(r'Bricolage', s) and re.search(r'font-size:\s*(1\d|2\d|3[01])px[^}]*Bricolage|Bricolage[^}]*font-size:\s*(1\d|2\d|3[01])px', s):
-        issues.append(('LỖI', 'bricolage-nho', 0, '', 'Bricolage chỉ từ 32 px – chữ nhỏ hơn dùng Be Vietnam Pro.'))
     return issues
 
 

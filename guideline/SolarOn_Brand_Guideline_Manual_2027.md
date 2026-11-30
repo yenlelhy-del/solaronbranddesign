@@ -1,6 +1,6 @@
 # SolarOn – Brand Guideline Manual 2027
 
-**Hướng dẫn nhận diện thương hiệu · Phiên bản 1.1 · Tháng 11/2026**
+**Hướng dẫn nhận diện thương hiệu · Phiên bản 1.2 · Tháng 11/2026**
 
 Tài liệu bàn giao cho đội marketing nội bộ, agency thiết kế, nhà in và đơn vị thi công.
 
@@ -288,10 +288,9 @@ Mọi trường hợp không có ở đây phải hỏi người duyệt thươn
 
 ## 5. Typography
 
-SolarOn dùng **hai font, mỗi font một vai**. Cả hai miễn phí trên Google Fonts, đủ bộ dấu tiếng Việt.
+SolarOn dùng **một họ font duy nhất: Be Vietnam Pro**, cho cả tiêu đề, con số, nút bấm lẫn nội dung. Font miễn phí trên Google Fonts, đủ bộ dấu tiếng Việt, dấu rõ nhất ở cả cỡ lớn lẫn cỡ nhỏ. Thứ bậc chữ tạo bằng **cỡ chữ và độ đậm**, không bằng font khác.
 
-- **Bricolage Grotesque** (font nhấn): tiêu đề, con số, nút bấm. Tạo dấu ấn riêng.
-- **Be Vietnam Pro** (font nội dung): đoạn văn, chú thích, nhãn, bảng, mọi chữ nhỏ. Dấu tiếng Việt rõ nhất.
+Từ phiên bản 1.2 (11/2026) bỏ Bricolage Grotesque: thử nghiệm với khách hàng cho thấy font này khó đọc. Tài liệu, mẫu thiết kế và website cũ dùng Bricolage phải chuyển sang Be Vietnam Pro.
 
 Logo là hình vẽ, không dùng font nào và không được gõ lại.
 
@@ -299,25 +298,25 @@ Logo là hình vẽ, không dùng font nào và không được gõ lại.
 
 | Vai trò | Font | Độ đậm | Cỡ màn hình | Cỡ in | Ghi chú |
 |---|---|---|---|---|---|
-| Tiêu đề lớn | Bricolage Grotesque | 800 | 48–96 px | 28–48 pt | Dãn dòng 1,1 |
-| Tiêu đề mục | Bricolage Grotesque | 700 | 32–48 px | 18–28 pt | |
-| Con số, giá | Bricolage Grotesque | 800 | từ 32 px | từ 18 pt | Đơn vị viết nhỏ bằng Be Vietnam Pro |
-| Nút bấm | Bricolage Grotesque | 700 | từ 32 px | từ 18 pt | Chữ Navy trên nền Tropical Green |
+| Tiêu đề lớn | Be Vietnam Pro | 800 | 48–96 px | 28–48 pt | Dãn dòng 1,1–1,15 |
+| Tiêu đề mục | Be Vietnam Pro | 700 | 24–48 px | 16–28 pt | Dãn dòng 1,2 |
+| Con số, giá | Be Vietnam Pro | 800 | từ 32 px | từ 18 pt | Đơn vị viết nhỏ, độ đậm 600 |
+| Nút bấm | Be Vietnam Pro | 700 | 16–20 px | – | Chữ Navy trên nền Tropical Green |
 | Nội dung | Be Vietnam Pro | 400 | 16–28 px | 10–12 pt | Dãn dòng 1,5–1,6, màu Steel |
 | Nhãn | Be Vietnam Pro | 600 | 12–24 px | 8–9 pt | Viết hoa, giãn chữ 0,1 em |
 
-### 5.2 Quy tắc dùng Bricolage Grotesque
+### 5.2 Quy tắc dùng chữ
 
-1. Chỉ dùng từ 32 px trên màn hình, từ 18 pt khi in. Nhỏ hơn thì dùng Be Vietnam Pro.
-2. Giữ khoảng chữ mặc định, **không khép chữ**: râu chữ ư, ơ sẽ dính vào chữ sau.
-3. Dùng bản cỡ trung (optical size 48). Không dùng bản 96pt hay bản hẹp (Condensed).
-4. Không viết hoa toàn bộ câu dài. Nhãn viết hoa dùng Be Vietnam Pro.
-5. Soi chữ ư, ơ và dấu chồng (ẫ, ổ, ể) ở cỡ thật trước khi đăng hoặc in.
-6. Không quá hai độ đậm trên một trang; không dùng chữ nghiêng cho tiêu đề.
+1. Chỉ dùng Be Vietnam Pro. Không thêm font thứ hai cho tiêu đề hay trang trí.
+2. Tối đa ba độ đậm trên một trang hoặc một bài: thường là 800 hoặc 700 cho tiêu đề, 600 cho nhãn, 400 cho nội dung.
+3. Tiêu đề lớn có thể khép chữ nhẹ, tối đa −1% (−0,01 em). Không khép hơn: râu chữ ư, ơ sẽ dính vào chữ sau.
+4. Không viết hoa toàn bộ câu dài. Chỉ nhãn ngắn mới viết hoa.
+5. Không dùng chữ nghiêng cho tiêu đề.
+6. Soi chữ ư, ơ và dấu chồng (ẫ, ổ, ể) ở cỡ thật trước khi đăng hoặc in.
 
 ![Kiểm tra dấu tiếng Việt](assets/22_kiem_tra_dau.png)
 
-**Cài đặt:** tải từ fonts.google.com (“Bricolage Grotesque”, “Be Vietnam Pro”). Trên web, khai báo trục optical size: `font-variation-settings: "opsz" 48`.
+**Cài đặt:** tải “Be Vietnam Pro” từ fonts.google.com, đủ 400, 600, 700, 800. Khi xuất PDF hoặc ảnh, dùng file TTF đầy đủ trong thư mục `fonts/`; bản font cắt nhỏ (subset) dễ làm vỡ dấu tiếng Việt.
 
 ---
 
@@ -423,7 +422,7 @@ Mỗi loại bài có một màu nền cố định để khách lướt là nh�
 |---|---|
 | Khổ bài | Feed 1080 × 1350 (4:5), lề 80 px; vuông 1080 × 1080 cho Zalo |
 | Chân bài | Đường kẻ mảnh, logo 190 px bên trái, “Hotline 056 395 9999” bên phải |
-| Tiêu đề | Bricolage 800, 92–128 px, tối đa 4 dòng, dưới 10 chữ |
+| Tiêu đề | Be Vietnam Pro 800, 92–128 px, tối đa 4 dòng, dưới 10 chữ |
 | Nội dung | Be Vietnam Pro, từ 28 px, tối đa 3 dòng |
 | Lời mời | Một câu: vuốt xem, nhắn tin hoặc gọi. **Không vẽ nút giả trên ảnh tĩnh** |
 | Vòng nút nguồn | Tối đa một lần mỗi bài, cắt mép, không đè chữ |
@@ -440,7 +439,7 @@ Mỗi loại bài có một màu nền cố định để khách lướt là nh�
 **Thumbnail YouTube 1280 × 720:**
 
 - Nửa ảnh, nửa khối màu. Khối màu giúp thumbnail giữ hình trên cả giao diện sáng và tối, và nổi bật khi thu nhỏ.
-- Tiêu đề tối đa 5 chữ, Bricolage 800.
+- Tiêu đề tối đa 5 chữ, Be Vietnam Pro 800.
 - Một nhãn trắng ở góc trên chứa logo và tên series (ví dụ “HỎI ĐÁP MÁI NHÀ #1”).
 - Để trống góc dưới phải vì thời lượng video che.
 - Đánh số series (#1, #2…) để khán giả xem tiếp.
@@ -460,7 +459,7 @@ Mỗi loại bài có một màu nền cố định để khách lướt là nh�
 ![Trang chủ](assets/16_trang_chu.png)
 
 - **Đầu trang:** logo 150 px bên trái, tối đa 4 mục menu, nút “Hotline” nền Navy bên phải. Không dùng dòng mô tả ở đầu trang.
-- **Hero:** nhãn Leaf, tiêu đề Bricolage 800 cỡ 64–72 px, mô tả 20 px, một nút chính xanh và một nút viền Navy.
+- **Hero:** nhãn Leaf, tiêu đề Be Vietnam Pro 800 cỡ 64–72 px, mô tả 20 px, một nút chính xanh và một nút viền Navy.
 - **Ảnh:** người thật trong nhà thật, bo góc 24 px.
 - **Dải số:** nền Cloud, thẻ trắng; Sun Gold chỉ nhấn một con số.
 - **Dưới nút:** luôn ghi giá nào niêm yết, giá nào ước tính.
@@ -480,9 +479,9 @@ Mỗi loại bài có một màu nền cố định để khách lướt là nh�
 
 | Thành phần | Quy định |
 |---|---|
-| Tiêu đề | Bricolage 800. H1 64–72 px máy tính, 36–40 px điện thoại; H2 40 / 28 px |
+| Tiêu đề | Be Vietnam Pro 800. H1 64–72 px máy tính, 36–40 px điện thoại; H2 40 / 28 px |
 | Nội dung | Be Vietnam Pro 400, 18–20 px máy tính, 16 px điện thoại, dãn dòng 1,5 |
-| Nút chính | Nền Tropical Green, chữ Navy Bricolage 700, cao 48–56 px, bo tròn |
+| Nút chính | Nền Tropical Green, chữ Navy Be Vietnam Pro 700, cao 48–56 px, bo tròn |
 | Nút phụ | Viền Navy 2 px; nút tối nền Navy chữ trắng (Hotline) |
 | Lưới | Rộng tối đa 1440 px; lề 80 px máy tính, 20 px điện thoại |
 | Nền khối | Trắng và Cloud xen kẽ; Navy cho khối nhấn; tối đa một khối Sun Gold mỗi trang |
@@ -528,7 +527,7 @@ Mỗi loại bài có một màu nền cố định để khách lướt là nh�
 **Danh thiếp 90 × 54 mm:**
 
 - Mặt trước nền Navy: logo bản nền tối, căn giữa, không dòng mô tả; vòng nút nguồn Navy nhạt cắt mép góc dưới phải.
-- Mặt sau nền trắng: logo màu chính; họ tên Bricolage; chức danh và liên hệ Be Vietnam Pro.
+- Mặt sau nền trắng: logo màu chính; họ tên Be Vietnam Pro 700; chức danh và liên hệ Be Vietnam Pro 400.
 
 **Chữ ký email:** họ tên, chức danh, logo PNG cao 44 px, hotline, website. Không ảnh nền, không câu trích dẫn, không nhiều màu.
 
@@ -548,7 +547,7 @@ Mỗi loại bài có một màu nền cố định để khách lướt là nh�
 
 1. Logo đúng phiên bản, đủ khoảng trống, lấy từ file gốc.
 2. Màu trong bảng; chữ đạt tương phản tối thiểu.
-3. Bricolage từ 32 px; soi dấu ư, ơ ở cỡ thật.
+3. Chỉ dùng Be Vietnam Pro; soi dấu ư, ơ ở cỡ thật.
 4. Số tiết kiệm ghi “ước tính”; giá ghi niêm yết.
 5. Có “Hotline 056 395 9999”, không ghi Zalo.
 6. Ảnh thật; ảnh hãng ghi nơi chụp; ảnh AI chỉ cho bài chung.
@@ -597,8 +596,10 @@ Mọi file PNG có **nền trong suốt**, đã cắt sát kèm lề an toàn 4%
 
 - [ ] Chỉ định **người duyệt thương hiệu**.
 - [ ] Chọn màu **Pantone** cho Tropical Green và Deep Navy cùng nhà in; duyệt bản in thử.
-- [ ] **Đăng ký nhãn hiệu** SolarOn tại Cục Sở hữu trí tuệ (nhóm 9, 35, 37).
-- [ ] Thay logo mới trên solaron.vn, Zalo OA, Facebook, sale kit.
+- [ ] **Đăng ký nhãn hiệu** SOLARON (chữ và logo) tại Cục Sở hữu trí tuệ, nhóm 9, 11, 35, 37.
+- [x] Thay logo mới trên solaron.vn (11/2026).
+- [ ] Thay logo mới trên Zalo OA, Facebook, sale kit; thống nhất tên tài khoản solaron.vn.
+- [ ] Chuyển font website và mọi mẫu thiết kế cũ từ Bricolage sang Be Vietnam Pro.
 - [ ] Chụp bộ ảnh công trình thật (5 cảnh mỗi công trình), có đồng ý của chủ nhà.
 - [ ] Chốt nội dung 3 video đầu của series hỏi đáp cùng đội kỹ thuật.
 
@@ -608,7 +609,7 @@ Mọi file PNG có **nền trong suốt**, đã cắt sát kèm lề an toàn 4%
 
 **Màu:** Deep Navy #071B49 · Tropical Green #00CB6E · Trắng #FFFFFF · Cloud #F7F8FA · Steel #3A4660 · Line #E2E6EE · Midnight #030D26 · Leaf #007543 · Mint #DDF7EA · Sky #CFE8FF · Sand #F7F1E6 · Sun Gold #FFC447 · Mist #C9D2E3
 
-**Font:** Bricolage Grotesque (tiêu đề, số, nút; từ 32 px) · Be Vietnam Pro (nội dung, nhãn)
+**Font:** Be Vietnam Pro cho mọi chữ (800 tiêu đề lớn, con số · 700 tiêu đề mục, nút · 600 nhãn · 400 nội dung)
 
 **Dòng mô tả:** ĐIỆN MẶT TRỜI · PIN LƯU TRỮ (mặc định không dùng; chỉ dùng khi chủ thương hiệu yêu cầu)
 
@@ -620,4 +621,4 @@ Mọi file PNG có **nền trong suốt**, đã cắt sát kèm lề an toàn 4%
 
 ---
 
-*SolarOn Brand Guideline Manual 2027 · Phiên bản 1.1 · Lưu hành nội bộ và đối tác.*
+*SolarOn Brand Guideline Manual 2027 · Phiên bản 1.2 · Lưu hành nội bộ và đối tác.*

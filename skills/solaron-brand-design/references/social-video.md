@@ -51,7 +51,7 @@ Mỗi loại bài có một màu nền cố định để khách lướt là nh�
 |---|---|
 | Khổ bài | Feed 1080 × 1350 (4:5), lề 80 px; vuông 1080 × 1080 cho Zalo |
 | Chân bài | Đường kẻ mảnh, logo 190 px bên trái, “Hotline 056 395 9999” bên phải |
-| Tiêu đề | Bricolage 800, 92–128 px, tối đa 4 dòng, dưới 10 chữ |
+| Tiêu đề | Be Vietnam Pro 800, 92–128 px, tối đa 4 dòng, dưới 10 chữ |
 | Nội dung | Be Vietnam Pro, từ 28 px, tối đa 3 dòng |
 | Lời mời | Một câu: vuốt xem, nhắn tin hoặc gọi. **Không vẽ nút giả trên ảnh tĩnh** |
 | Vòng nút nguồn | Tối đa một lần mỗi bài, cắt mép, không đè chữ |
@@ -66,7 +66,7 @@ Mỗi loại bài có một màu nền cố định để khách lướt là nh�
 **Thumbnail YouTube 1280 × 720:**
 
 - Nửa ảnh, nửa khối màu. Khối màu giúp thumbnail giữ hình trên cả giao diện sáng và tối, và nổi bật khi thu nhỏ.
-- Tiêu đề tối đa 5 chữ, Bricolage 800.
+- Tiêu đề tối đa 5 chữ, Be Vietnam Pro 800.
 - Một nhãn trắng ở góc trên chứa logo và tên series (ví dụ “HỎI ĐÁP MÁI NHÀ #1”).
 - Để trống góc dưới phải vì thời lượng video che.
 - Đánh số series (#1, #2…) để khán giả xem tiếp.
@@ -80,7 +80,7 @@ Mỗi loại bài có một màu nền cố định để khách lướt là nh�
 ## Thông số dựng (khổ 1080 × 1350)
 
 - Lề 80 px. Chân bài: vạch 2 px ở y ≈ 1236 (nền sáng `#D9DEE8`, nền tối trắng 22%), logo 190 px tại x = 80, “Hotline 056 395 9999” Be Vietnam Pro 600 28 px căn phải x = 1000.
-- Tiêu đề Bricolage 800 92–128 px, ≤ 4 dòng, < 10 chữ; nội dung Be Vietnam Pro ≥ 28 px, ≤ 3 dòng.
+- Tiêu đề Be Vietnam Pro 800 92–128 px, ≤ 4 dòng, < 10 chữ; nội dung Be Vietnam Pro ≥ 28 px, ≤ 3 dòng.
 - Vòng nút nguồn: `../assets/supergraphic/power_ring_{White,Mint,NavyLight,Line}.svg` hoặc `scripts/power_ring.py`; trắng trên Mint, Mint trên trắng, NavyLight (#12306E) trên Navy; cắt mép khung.
 - **Vì sao khối màu, không nền trắng** (thumbnail, bìa Shorts, bài số): khối màu giữ hình trên giao diện sáng lẫn tối của Facebook/YouTube/Zalo, nổi khi thu nhỏ, và mỗi khuôn có một màu cố định để khách lướt là nhận ra. Nền trắng chỉ dùng cho khuôn Ưu đãi và bài sản phẩm có ảnh hãng nền trắng.
 - Ảnh sản phẩm hãng: đặt trong thẻ trắng bo 24 px trên nền màu, chú thích nơi chụp/nguồn (“Ảnh: FoxESS”, “Công trình FoxESS tại Úc”).

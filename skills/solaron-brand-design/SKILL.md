@@ -1,11 +1,11 @@
 ---
 name: solaron-brand-design
-description: Thiết kế mọi ấn phẩm SolarOn đúng Brand Guideline 2027 – logo chữ thường solaron, màu, font Bricolage/Be Vietnam Pro, social, video, website, landing page, in ấn. Dùng khi làm hoặc duyệt bất kỳ thiết kế, nội dung, trang web nào mang thương hiệu SolarOn.
+description: Thiết kế mọi ấn phẩm SolarOn đúng Brand Guideline 2027 – logo chữ thường solaron, màu, font Be Vietnam Pro, social, video, website, landing page, in ấn. Dùng khi làm hoặc duyệt bất kỳ thiết kế, nội dung, trang web nào mang thương hiệu SolarOn.
 ---
 
-# SolarOn – Brand Design Skill (Guideline 2027 v1.0)
+# SolarOn – Brand Design Skill (Guideline 2027 v1.2)
 
-Bản chốt: `guideline/SolarOn_Brand_Guideline_Manual_2027.pdf` (v1.1, khổ dọc) và `..._ngang.pdf` (khổ ngang) ở gốc repo. Khi skill và PDF khác nhau, **PDF thắng**.
+Bản chốt: `guideline/SolarOn_Brand_Guideline_Manual_2027.pdf` (v1.2, khổ dọc) và `..._ngang.pdf` (khổ ngang) ở gốc repo. Khi skill và PDF khác nhau, **PDF thắng**.
 Trường hợp guideline không nói tới: **không tự đặt quy tắc mới** – hỏi người duyệt thương hiệu.
 
 ## Quy trình làm một ấn phẩm
@@ -38,7 +38,7 @@ Trường hợp guideline không nói tới: **không tự đặt quy tắc mớ
 5. **Tropical Green #00CB6E không làm chữ trên nền sáng** → dùng Leaf #007543. Nút xanh thì **chữ Navy**, không chữ trắng.
 6. **Không gradient, đổ bóng, ánh kim, phát sáng** trên logo, nền, khối hero.
 7. **Sun Gold #FFC447** chỉ cho **một** con số hoặc **một** ưu đãi, < 10% diện tích, chữ trên nó chỉ Navy. Trên nền Sun Gold: logo màu chính trong **nhãn trắng bo tròn**, **tối đa một nhãn tròn mỗi khung**.
-8. **Bricolage Grotesque (opsz 48) chỉ từ 32 px / 18 pt**, khoảng chữ mặc định (không khép), không nghiêng. Nhỏ hơn → **Be Vietnam Pro**. Không dùng font nào khác (không Plus Jakarta, không Fraunces…).
+8. **Chỉ một font: Be Vietnam Pro** cho mọi chữ – 800 tiêu đề lớn và con số, 700 tiêu đề mục và nút, 600 nhãn, 400 nội dung; tối đa ba độ đậm mỗi trang, khép chữ tối đa −0,01 em, không nghiêng tiêu đề. **Không dùng Bricolage Grotesque** (bỏ từ v1.2 – khách thấy khó đọc) và không font nào khác (không Poppins, Plus Jakarta, Fraunces…).
 9. **Vòng nút nguồn phải là đúng glyph chữ o của logo** (`assets/supergraphic/`), tối đa một lần mỗi bài, cắt mép, không đè chữ.
 10. **Không vẽ nút giả** (nút bấm, thanh trượt) trên ảnh tĩnh.
 11. **Ảnh**: ảnh thật trước. Ảnh AI chỉ cho bài kiến thức chung, ghi “ảnh minh hoạ” – **không** cho công trình, câu nói khách, báo giá. Ảnh hãng (FoxESS, Growatt) **ghi nơi chụp**, không nhận là công trình SolarOn.
@@ -52,6 +52,6 @@ Trường hợp guideline không nói tới: **không tự đặt quy tắc mớ
 
 ## Công cụ
 
-- `scripts/brand_lint.py PATH…` – quét HTML/CSS/SVG/MD/TXT tìm vi phạm (SOLARON trong chữ, Zalo, gradient, xanh trên nền sáng, chữ trắng trên nút xanh, khép chữ Bricolage, font lạ, nghiêng tiêu đề).
+- `scripts/brand_lint.py PATH…` – quét HTML/CSS/SVG/MD/TXT tìm vi phạm (SOLARON trong chữ, Zalo, gradient, xanh trên nền sáng, chữ trắng trên nút xanh, dùng Bricolage hoặc font lạ, khép chữ quá −0,01 em, nghiêng tiêu đề).
 - `scripts/contrast_check.py FG BG` – tỷ lệ tương phản WCAG; không tham số = in bảng toàn bộ cặp màu thương hiệu.
 - `scripts/power_ring.py CX CY R COLOR` – xuất `<g>` SVG vòng nút nguồn đúng glyph để chèn vào thiết kế.

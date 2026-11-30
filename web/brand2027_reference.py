@@ -2,7 +2,7 @@
 
 - New lowercase logo (SVG) in header and footer; legacy PNGs replaced in assets.
 - Favicon set from the power-button icon.
-- Fonts: Bricolage Grotesque (opsz 48) for headings and buttons, Be Vietnam Pro for text.
+- Font: Be Vietnam Pro only (guideline v1.2) – 800 headings, 700 sub-headings and buttons, 600 labels, 400 text.
 - Colour rules: Tropical Green only on dark backgrounds; green text on light backgrounds uses Leaf #007543;
   primary buttons have Navy text; no gradients on hero blocks.
 - Brand name written “SolarOn” in text (logo stays lowercase).
@@ -15,16 +15,18 @@ MARK = 'id="brand-2027"'
 LEAF, NAVY, GREEN = '#007543', '#071B49', '#00CB6E'
 
 FONT_LINK = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-             '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" rel="stylesheet">')
+             '<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">')
+FRAUNCES = '&family=Fraunces:ital,opsz,wght,SOFT@1,9..144,500..700,100'  # chữ nghiêng cũ của Nhà xanh, không còn dùng
+OLD_FONT_LINK = '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" rel="stylesheet">'
 ICONS = ('<link rel="icon" href="/assets/brand/favicon.ico" sizes="any">'
          '<link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">'
          '<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">'
          '<meta name="theme-color" content="#071B49">')
 
-HEAD_FONT = "'Bricolage Grotesque','Be Vietnam Pro',Arial,sans-serif"
+HEAD_FONT = "'Be Vietnam Pro',Arial,sans-serif"
 COMMON_CSS = f"""
 :root{{--green-on-white:{LEAF};--deepgreen:{LEAF};--blue:{NAVY}}}
-h1,h2,h3,.about-h1{{font-family:{HEAD_FONT};font-variation-settings:'opsz' 48;letter-spacing:0!important}}
+h1,h2,h3,.about-h1{{font-family:{HEAD_FONT};font-variation-settings:normal;letter-spacing:-0.01em!important}}
 h1,h2{{font-weight:800}}
 .btn.primary{{color:{NAVY}!important}}
 .pill,.badge,.about-page .intro-note strong,.about-page .process-no,.about-page .about-overline,
@@ -49,14 +51,41 @@ function lum(m){var f=function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.0
 function green(m){return m&&m[0]<70&&m[1]>140&&m[2]<150}
 function bgL(e){while(e&&e.nodeType===1){var s=getComputedStyle(e);if(s.backgroundImage&&s.backgroundImage!=='none'){if(s.backgroundImage.indexOf('url(')>-1)return null;var c=rgb((s.backgroundImage.match(/rgba?\\([^)]*\\)/)||[])[0]);return c?lum(c):null}var b=rgb(s.backgroundColor);if(b)return lum(b);e=e.parentElement}return 1}
 function run(){document.querySelectorAll('body *').forEach(function(e){var cs=getComputedStyle(e);
-if(cs.fontFamily.indexOf('Bricolage')===1&&parseFloat(cs.fontSize)<32)e.style.setProperty('font-family',"'Be Vietnam Pro',Arial,sans-serif",'important');
+var ls=parseFloat(cs.letterSpacing);if(ls<0&&ls<-.0101*parseFloat(cs.fontSize))e.style.setProperty('letter-spacing','-0.01em','important');
 var bg=rgb(cs.backgroundColor);if(green(bg)&&e.textContent.trim()){e.style.setProperty('background-color','#00CB6E','important');e.style.setProperty('color','#071B49','important');return}
 if(green(rgb(cs.color))){var l=bgL(e);if(l!==null&&l>.5)e.style.setProperty('color','#007543','important');else if(l!==null)e.style.setProperty('color','#00CB6E','important')}})}
 if(document.readyState!=='loading')run();else document.addEventListener('DOMContentLoaded',run);document.addEventListener('click',function(){setTimeout(run,50)})})();</script>"""
 # “Nhà xanh” brochure: map its own palette onto the brand palette
 NHA_XANH_CSS = f"""
 :root{{--leaf:{LEAF};--forest:{NAVY};--forest2:#030D26;--moss:#3A4660;--bloom:#FFC447;--sun:#FFC447;--sage:#DDF7EA;--sand:#F7F1E6;--bg:#FFFFFF;--ink:{NAVY};--mute:#3A4660;--line:#E2E6EE}}
-.hx .l1{{font-family:{HEAD_FONT}!important;font-style:normal!important;font-weight:800!important;font-variation-settings:'opsz' 48!important;letter-spacing:0!important}}
+/* bỏ gradient trang trí → khối phẳng theo bảng màu */
+.hx .dash{{background:{GREEN}!important}}.hx mark::before{{background:#FFC447!important}}
+.hero{{background:#DDF7EA!important}}.eco,.res{{background:#DDF7EA!important}}
+.stage2.f{{background:#EEF8F1!important}}.stage2.g{{background:#EEF6FA!important}}
+.after,.luxe,.call{{background:{NAVY}!important}}
+.tr .now{{background:{NAVY}!important}}.tr .aft{{background:{GREEN}!important}}
+.line i{{background:repeating-linear-gradient(90deg,#E2E6EE 0 8px,#F7F8FA 8px 16px)!important}}.line::after{{background:{GREEN}!important}}
+/* điện thoại */
+@media (max-width:600px){{
+ .top{{padding:10px 16px!important;gap:12px}}
+ .logo img{{height:26px!important}}
+ .top .btn{{min-height:44px!important;padding:0 16px!important;font-size:14px!important}}
+ .hcard{{padding:24px 20px 22px!important}}
+ .hx{{line-height:1.02!important;margin:4px 0 16px!important}}
+ .hx .dash{{display:none!important}}
+ .hx .l1{{font-size:clamp(42px,12vw,60px)!important;gap:.08em!important}}
+ .hx .l2{{font-size:clamp(40px,11.4vw,58px)!important;margin-top:.04em!important}}
+ .hcard>p{{font-size:17px!important;line-height:1.55!important}}
+ .hcard .row{{display:grid!important;grid-template-columns:1fr;gap:10px!important}}
+ .hcard .row .btn{{width:100%;min-height:52px!important;font-size:16px!important}}
+ .chips{{gap:6px!important}}.chips span{{font-size:13.5px!important;padding:7px 10px 7px 24px!important}}.chips span::before{{left:8px!important}}
+ .hint,.calc .hint,small,.lbl,.small{{font-size:14px!important;line-height:1.5!important}}
+ li,p{{font-size:max(1em,15px)}}
+ .calc .seg button{{min-height:44px!important;font-size:15px!important}}
+ .band{{padding-left:16px!important;padding-right:16px!important}}
+ .tel,footer a{{display:inline-flex;align-items:center;min-height:44px}}
+}}
+.hx .l1{{font-family:{HEAD_FONT}!important;font-style:normal!important;font-weight:800!important;font-variation-settings:normal!important;letter-spacing:-0.01em!important}}
 """
 
 LOGO_PRIMARY = '<img class="solaron-logo" src="/assets/brand/solaron_Logo_Primary_web.svg" width="2048" height="449" alt="SolarOn" decoding="async">'
@@ -87,15 +116,24 @@ def brand_name(text):
     return re.sub(r'(?<![\w/.-])SOLARON(?![\w])', 'SolarOn', text)
 
 
+def refresh(page, nha_xanh=False):
+    """Page already branded: swap in the current CSS, font link and contrast script (keeps it idempotent)."""
+    css = COMMON_CSS + (NHA_XANH_CSS if nha_xanh else '')
+    page = re.sub(r'<style ' + re.escape(MARK) + r'>.*?</style>', lambda m: f'<style {MARK}>{css}</style>', page, count=1, flags=re.S)
+    page = page.replace(OLD_FONT_LINK, FONT_LINK.split('crossorigin>')[1])
+    page = re.sub(r'<script id="brand-2027-contrast">.*?</script>', lambda m: LEAF_JS, page, count=1, flags=re.S)
+    return page.replace(FRAUNCES, '')
+
+
 def apply(page, nha_xanh=False):
     if MARK in page:
-        return page
+        return refresh(page, nha_xanh)
     page = re.sub(r'<img class="solaron-logo" src="/assets/SOLARON_Primary_2400px\.png"[^>]*>', LOGO_PRIMARY, page)
     page = re.sub(r'<img class="solaron-logo" src="/assets/SOLARON_White_2400px\(1\)\.png"[^>]*>', LOGO_REVERSE, page)
     # old uppercase logo embedded as a data URI (Nhà xanh brochure)
     page = re.sub(r'<img src="data:image/svg\+xml;base64,[A-Za-z0-9+/=]+" alt="SolarOn" width="150" height="33">',
                   '<img src="/assets/brand/solaron_Logo_Primary_web.svg" alt="SolarOn" width="150" height="33" style="width:150px;height:auto">', page)
-    page = re.sub(r'<link rel="(?:shortcut )?icon"[^>]*>', '', page)
+    page = re.sub(r'<link rel="(?:shortcut )?icon"[^>]*>', '', page).replace(FRAUNCES, '')
     if nha_xanh:
         page = remap_styles(page, NHA_XANH_MAP)
     css = COMMON_CSS + (NHA_XANH_CSS if nha_xanh else '')

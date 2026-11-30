@@ -6,7 +6,7 @@
 
 1. Logo đúng phiên bản, đủ khoảng trống, lấy từ file gốc.
 2. Màu trong bảng; chữ đạt tương phản tối thiểu.
-3. Bricolage từ 32 px; soi dấu ư, ơ ở cỡ thật.
+3. Chỉ dùng Be Vietnam Pro; soi dấu ư, ơ ở cỡ thật.
 4. Số tiết kiệm ghi “ước tính”; giá ghi niêm yết.
 5. Có “Hotline 056 395 9999”, không ghi Zalo.
 6. Ảnh thật; ảnh hãng ghi nơi chụp; ảnh AI chỉ cho bài chung.

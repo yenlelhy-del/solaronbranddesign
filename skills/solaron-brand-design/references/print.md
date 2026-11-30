@@ -30,7 +30,7 @@
 **Danh thiếp 90 × 54 mm:**
 
 - Mặt trước nền Navy: logo bản nền tối, căn giữa, không dòng mô tả; vòng nút nguồn Navy nhạt cắt mép góc dưới phải.
-- Mặt sau nền trắng: logo màu chính; họ tên Bricolage; chức danh và liên hệ Be Vietnam Pro.
+- Mặt sau nền trắng: logo màu chính; họ tên Be Vietnam Pro 700; chức danh và liên hệ Be Vietnam Pro 400.
 
 **Chữ ký email:** họ tên, chức danh, logo PNG cao 44 px, hotline, website. Không ảnh nền, không câu trích dẫn, không nhiều màu.
 

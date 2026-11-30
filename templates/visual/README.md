@@ -1,10 +1,14 @@
 # Khuôn visual SolarOn (Be Vietnam Pro, guideline v1.2)
 
-32 khuôn dựng sẵn, mỗi file một mã. Xem toàn bộ: `00_bang_khuon_visual.png`. Chọn khuôn theo nội dung: `skills/solaron-brand-design/references/brief-flow.md`.
+40 khuôn dựng sẵn, mỗi file một mã. Xem toàn bộ: `00_bang_khuon_visual.png`. Chọn khuôn theo nội dung: `skills/solaron-brand-design/references/brief-flow.md`.
 
 | Mã | File | Dùng cho |
 |---|---|---|
 | K1 | `K1_kien-thuc_bia-carousel.svg` | Kiến thức, câu hỏi khách hay hỏi – bìa carousel, nền Mint |
+| K2–K4 | `K*_carousel_*.svg` | Carousel: trang trong chỉ chữ, trang trong có ảnh, trang kết tóm tắt |
+| B1–B2 | `B*_hoa-don_*.svg` | Hoá đơn trước / sau khi lắp (4:5, vuông) – chỉ hoá đơn thật, chủ nhà đồng ý |
+| H1–H2 | `H*_hoi-dap-binh-luan_*.svg` | Thẻ hỏi đáp trả lời bình luận (vuông, 4:5) |
+| AD1 | `AD1-n_quang-cao_4-kho.svg` | Quảng cáo Meta một thông điệp: 1:1, 4:5, 9:16 (chừa 270/672/65 px), 1.91:1 |
 | T1 | `T1_tiet-kiem_con-so.svg` | Một con số tiết kiệm, nền Navy |
 | C1 | `C1_cong-trinh_cau-noi-chu-nha.svg` | Công trình thật + câu nói chủ nhà, nền Sand |
 | U1 | `U1_uu-dai_ba-buoc.svg` | Ưu đãi ba bước, nền trắng |
@@ -33,11 +37,7 @@ Xuất PNG đúng khổ (≥ 1080 px), soi dấu tiếng Việt ở cỡ thật,
 
 ## Lộ trình khuôn bổ sung (đề xuất, chờ duyệt)
 
-**Đợt 2 – dùng hằng tuần**
-1. Trang trong carousel cho K1: slide 2–4 (một ý mỗi slide, số thứ tự Leaf) và slide kết (tóm tắt + lời mời).
-2. Bộ quảng cáo Meta một thông điệp, ba khổ: 1:1, 4:5, 9:16, thêm 1.91:1 cho bài chia sẻ link.
-3. Trước / sau hoá đơn điện: hai cột tháng trước và sau lắp, ghi tháng, quy mô hệ, “ước tính” hoặc số trên hoá đơn thật đã được chủ nhà đồng ý.
-4. Thẻ hỏi đáp trả lời bình luận: câu hỏi của khách (ẩn tên) + trả lời ngắn của kỹ sư.
+**Đợt 2 – đã làm (11/2026):** K2–K4 carousel, AD1 quảng cáo 4 khổ, B1–B2 hoá đơn trước/sau, H1–H2 hỏi đáp bình luận.
 
 **Đợt 3 – kênh và video**
 5. Ảnh bìa Facebook Page, Zalo OA, kênh YouTube (vùng an toàn cho điện thoại), avatar từ icon nút nguồn.

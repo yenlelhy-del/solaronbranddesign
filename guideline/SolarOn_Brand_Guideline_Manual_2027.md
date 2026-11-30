@@ -559,8 +559,11 @@ Brief đủ thì đề xuất ngay. Thiếu thì hỏi **một lượt, tối đ
 
 | Nội dung | Khuôn chính | Phương án 2 |
 |---|---|---|
-| Kiến thức, câu hỏi khách hay hỏi | K1 | A2 |
+| Kiến thức, câu hỏi khách hay hỏi (carousel: bìa · trang trong · trang kết) | K1 · K2, K3 · K4 | A2 |
 | Tiết kiệm bằng một con số | T1 | S3 |
+| Hoá đơn thật trước / sau khi lắp (chủ nhà đồng ý) | B1 (4:5) · B2 (vuông) | T1 |
+| Trả lời câu hỏi trong bình luận | H1 (vuông) · H2 (4:5) | K1 |
+| Quảng cáo Meta: một thông điệp, bốn khổ 1:1, 4:5, 9:16, 1.91:1 | AD1 | – |
 | Bảo hành, độ bền | S1 | P3 |
 | Chính sách, giá điện, giờ cao điểm | S2 | S4 |
 | Công trình thật và câu nói chủ nhà | C1 | A2 |
@@ -571,6 +574,8 @@ Brief đủ thì đề xuất ngay. Thiếu thì hỏi **một lượt, tối đ
 | Video: hỏi đáp · con số · kỹ thuật tại nhà | Y1 + R1 · Y2 · Y3 + R2 | R3 · R4 (bìa nền sáng) |
 | Ảnh vuông Zalo OA, Facebook (bản vuông của K1, T1, C1, U1) | Q1 · Q2 · Q3 · Q4 | – |
 | Series ảnh công trình nhiều ảnh: 3 dọc · 4 vuông · 5 cảnh | G1 · G2 · G3 | Album khi hơn 5 ảnh |
+
+Quảng cáo khổ 9:16: chữ, logo, mặt người nằm trong dải an toàn, chừa 270 px phía trên, 672 px phía dưới và 65 px hai bên; không vẽ nút vì Meta tự gắn nút kêu gọi.
 
 Bài nhiều ảnh: cả bộ cùng một khổ, ảnh đầu là bìa có tiêu đề; các ảnh sau tràn khung, một nhãn trắng “n/N · tên cảnh”, chủ thể đặt giữa vì Facebook cắt giữa từng ô.
 

@@ -27,8 +27,11 @@ Hỏi thêm khi cần: thuộc series nào, số thứ tự (#1, 1/5…); hạn 
 
 | Nội dung | Dấu hiệu trong brief | Khuôn chính | Phương án 2 | Nền |
 |---|---|---|---|---|
-| Kiến thức, câu hỏi khách hay hỏi | “vì sao”, “có nên”, “bao lâu”, nhiều ý | **K1** bìa carousel | A2 (nếu có ảnh thật) | Mint |
-| Tiết kiệm bằng một con số | “tiết kiệm X triệu”, hoá đơn | **T1** | S3 (có ảnh gia đình) | Navy / Trắng |
+| Kiến thức, câu hỏi khách hay hỏi | “vì sao”, “có nên”, “bao lâu”, nhiều ý | **K1** bìa carousel + **K2/K3** trang trong (chữ / có ảnh) + **K4** trang kết | A2 (nếu có ảnh thật) | Mint |
+| Tiết kiệm bằng một con số | “tiết kiệm X triệu” | **T1** | S3 (có ảnh gia đình) | Navy / Trắng |
+| Hoá đơn điện trước / sau khi lắp | có hoá đơn thật hai kỳ cùng tháng, chủ nhà đồng ý | **B1** (4:5) · **B2** (vuông) | T1 (nếu chỉ có số ước tính) | Trắng |
+| Trả lời câu hỏi trong bình luận | câu hỏi thật của khách | **H1** (vuông, đăng trả lời) · **H2** (4:5, đăng bài) | K1 (khi cần nhiều ý) | Trắng |
+| Quảng cáo trả phí Meta | “chạy ads”, ngân sách, nhiều vị trí | **AD1** bộ 4 khổ một thông điệp | – | Trắng / ảnh |
 | Bảo hành, độ bền | “10 năm”, “chu kỳ sạc” | **S1** | P3 | Sun Gold |
 | Chính sách, giá điện, giờ cao điểm | nghị định, % bán lên lưới, đ/kWh | **S2** | S4 | Navy |
 | Công trình thật + câu nói chủ nhà | có ảnh công trình và câu nói đã được đồng ý | **C1** | A2 | Sand |
@@ -49,6 +52,19 @@ Hỏi thêm khi cần: thuộc series nào, số thứ tự (#1, 1/5…); hạn 
 | Series ảnh công trình thực tế, nhiều ảnh trong một bài | 3–5 ảnh một công trình | 3 ảnh dọc → **G1** · 4 ảnh → **G2** · đủ 5 cảnh → **G3** | album (> 5 ảnh) | ảnh bìa Sand/Trắng |
 
 In ấn (danh thiếp, báo giá, biển công trình, đồng phục) → `print.md`. Web, landing page → `web.md`.
+
+## Quảng cáo Meta (AD1)
+
+- Một thông điệp, xuất đủ 4 khổ: 1:1 (1080), 4:5 (1080 × 1350), 9:16 (1080 × 1920), 1.91:1 (1200 × 628).
+- Khổ 9:16: chữ, logo, mặt người nằm trong dải an toàn chung của Stories và Reels – chừa **270 px trên, 672 px dưới, 65 px hai bên**.
+- Không vẽ nút: Meta tự gắn nút kêu gọi (Gọi ngay, Gửi tin nhắn…). Chữ trên ảnh ngắn: tiêu đề ≤ 2 dòng, một dòng phụ.
+- Số liệu trong quảng cáo theo đúng luật số (ước tính, niêm yết, tên văn bản). Duyệt bản xem trước từng vị trí trong Ads Manager trước khi chạy.
+
+## Hoá đơn trước / sau (B1–B2)
+
+- Chỉ dùng hoá đơn **thật** của chủ nhà, cùng tháng của hai năm, chủ nhà đồng ý công bố; che tên, địa chỉ, mã khách hàng trên ảnh hoá đơn.
+- Ghi quy mô hệ và pin; con số chênh lệch là **một** điểm nhấn Sun Gold duy nhất.
+- Không có hoá đơn thật → dùng T1 với số “ước tính”.
 
 ## Bài nhiều ảnh (G1–G3) trên Facebook
 

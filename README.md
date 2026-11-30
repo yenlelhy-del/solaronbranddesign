@@ -5,15 +5,18 @@ Nguồn chuẩn duy nhất cho nhận diện thương hiệu **SolarOn** (điệ
 > Bản chốt: [`guideline/SolarOn_Brand_Guideline_Manual_2027.pdf`](guideline/SolarOn_Brand_Guideline_Manual_2027.pdf) (khổ dọc) và [`..._ngang.pdf`](guideline/SolarOn_Brand_Guideline_Manual_2027_ngang.pdf) (khổ ngang) – v1.2, 11/2026 (một font duy nhất: Be Vietnam Pro).
 > Khi có chỗ khác nhau, PDF là bản thắng. Trường hợp không có trong guideline: hỏi người duyệt thương hiệu, không tự đặt quy tắc.
 
+> **Đội marketing bắt đầu ở đây:** [`HUONG_DAN_MARKETING.md`](HUONG_DAN_MARKETING.md) – quy trình brief → hỏi đáp → chọn khuôn → dựng → duyệt, cách nhờ Claude, 10 điều bài nào cũng phải đúng.
+
 ## Có gì trong repo
 
 | Thư mục | Nội dung |
 |---|---|
-| `guideline/` | Manual 2027: PDF (bàn giao), `.md`, `.txt`, 22 bảng minh hoạ độ phân giải cao |
+| `guideline/` | Manual 2027: PDF (bàn giao), `.md`, `.txt`, 23 bảng minh hoạ độ phân giải cao |
 | `logo/` | Bộ logo chính thức: `01_Logo`, `02_Logo_kem_mo_ta`, `03_Icon` + `Favicon` – SVG, PDF, EPS, PNG nền trong suốt 1000/3000/6000 px |
 | `fonts/` | Be Vietnam Pro (18 file), giấy phép OFL, hướng dẫn cài – font duy nhất của thương hiệu |
+| `templates/` | **21 khuôn visual dựng sẵn** theo mã (K1, T1, C1, U1, S1–S4, A1–A2, P1–P4, ST1–2, R1–2, Y1–3) – SVG chỉnh được + ảnh mẫu; `BRIEF_MAU.md` |
 | `tokens/` | `tokens.json` (màu, cặp tương phản, font, cỡ chữ, logo, khổ), `brand.css` (biến CSS + luật nền tảng) |
-| `skills/solaron-brand-design/` | **Skill thiết kế** cho Claude và agent: `SKILL.md`, `references/` theo từng hạng mục, `assets/` (logo SVG, vòng nút nguồn), `scripts/` (lint, tương phản, vòng nút nguồn) |
+| `skills/solaron-brand-design/` | **Skill thiết kế** cho Claude và agent: `SKILL.md`, `references/` theo từng hạng mục (gồm `brief-flow.md`: hỏi đáp brief và chọn khuôn), `assets/` (logo SVG, vòng nút nguồn, ảnh mẫu khuôn `formats/`), `scripts/` (lint, tương phản, vòng nút nguồn) |
 | `web/` | Mã tham chiếu áp guideline lên solaron.vn (`brand2027_reference.py`) |
 
 ## Dùng nhanh

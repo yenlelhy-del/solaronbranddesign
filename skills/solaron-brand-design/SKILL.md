@@ -1,6 +1,6 @@
 ---
 name: solaron-brand-design
-description: Thiết kế mọi ấn phẩm SolarOn đúng Brand Guideline 2027 – logo chữ thường solaron, màu, font Be Vietnam Pro, social, video, website, landing page, in ấn. Dùng khi làm hoặc duyệt bất kỳ thiết kế, nội dung, trang web nào mang thương hiệu SolarOn.
+description: Thiết kế và đề xuất visual cho mọi ấn phẩm SolarOn đúng Brand Guideline 2027 – hỏi đáp brief, chọn khuôn theo mã (K1, T1, C1, U1, S1–S4, A1–A2, P1–P4, ST, R, Y), logo chữ thường solaron, màu, font Be Vietnam Pro, social, video, website, in ấn. Dùng khi đội content/marketing nhờ làm, đề xuất hoặc duyệt bất kỳ ảnh, bài, thiết kế, trang web nào mang thương hiệu SolarOn.
 ---
 
 # SolarOn – Brand Design Skill (Guideline 2027 v1.2)
@@ -10,7 +10,8 @@ Trường hợp guideline không nói tới: **không tự đặt quy tắc mớ
 
 ## Quy trình làm một ấn phẩm
 
-1. Xác định loại ấn phẩm → mở đúng file trong `references/` (bảng dưới).
+0. **Hỏi đáp brief → đề xuất khuôn** theo `references/brief-flow.md`: brief đủ thì đề xuất ngay; thiếu thì hỏi **một lượt, tối đa 5 câu, có lựa chọn sẵn**. Luôn trả **2–3 mã khuôn** (chính + phương án 2) kèm lý do, hai lựa chọn tiêu đề, nguồn con số, ảnh nên dùng, lời mời, và ảnh mẫu `assets/formats/<MÃ>.png`. Brief trái luật → nói rõ luật nào và cách làm đúng.
+1. Xác định loại ấn phẩm → mở đúng file trong `references/` (bảng dưới). Bài social/story/thumbnail dựng từ `/templates/visual/<MÃ>_…svg`.
 2. Lấy logo, icon, vòng nút nguồn **chỉ từ `assets/`** (hoặc `/logo` ở gốc repo). Không vẽ lại, không gõ logo bằng font.
 3. Dựng theo khuôn + token (`/tokens/tokens.json`, `/tokens/brand.css`).
 4. Chạy `scripts/brand_lint.py <file>` (HTML/CSS/SVG/MD) và `scripts/contrast_check.py` cho các cặp màu mới.
@@ -19,6 +20,7 @@ Trường hợp guideline không nói tới: **không tự đặt quy tắc mớ
 
 | Làm gì | Đọc |
 |---|---|
+| **Nhận brief, hỏi đáp, chọn khuôn visual theo nội dung** | `references/brief-flow.md` + `assets/formats/00_bang_khuon_visual.png` |
 | Logo, dòng mô tả, icon, khoảng trống, kích thước | `references/logo.md` |
 | Màu, tỷ lệ, cặp chữ–nền | `references/color.md` |
 | Font, cỡ chữ, dấu tiếng Việt | `references/typography.md` |

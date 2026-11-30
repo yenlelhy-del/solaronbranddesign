@@ -24,7 +24,7 @@ MỤC LỤC
 - 11. Đồng thương hiệu với FoxESS và Growatt
 - 12. Ứng dụng vật lý
 - 13. Văn phòng phẩm
-- 14. Quy trình duyệt và checklist
+- 14. Quy trình làm visual, duyệt và checklist
 - 15. Bộ file logo
 - 16. Việc còn mở
 - Phụ lục: bảng tra nhanh
@@ -538,10 +538,42 @@ Báo giá A4:
 - Mỗi dòng giá ghi rõ niêm yết (thiết bị) hay ước tính (vật tư, lắp đặt).
 - Ô ghi chú cuối: “Giá thiết bị theo niêm yết, đã gồm VAT. Vật tư và lắp đặt là ước tính, chốt sau khảo sát.”
 
-14. QUY TRÌNH DUYỆT VÀ CHECKLIST
-================================
+14. QUY TRÌNH LÀM VISUAL, DUYỆT VÀ CHECKLIST
+============================================
 
-Luồng duyệt: người làm tự soát 9 điểm → gửi người duyệt thương hiệu → đăng hoặc in.
+Luồng làm: brief → hỏi đáp (nếu thiếu) → chọn khuôn theo mã → dựng từ khuôn → tự soát 9 điểm → gửi người duyệt thương hiệu → đăng hoặc in.
+
+14.1 Hỏi đáp brief
+------------------
+
+Brief đủ thì đề xuất ngay. Thiếu thì hỏi một lượt, tối đa 5 câu, có lựa chọn sẵn (mẫu: templates/BRIEF_MAU.md trong repo):
+
+1. Mục tiêu: kiến thức, tiết kiệm, công trình thật, ưu đãi, sản phẩm, chính sách hay video?
+2. Kênh và khổ: Facebook feed 4:5, Zalo vuông, story, thumbnail YouTube, bìa Shorts, in ấn, web? Mặc định Facebook feed 1080 × 1350.
+3. Thông điệp một câu và con số, kèm nguồn: ước tính và quy mô hệ, giá niêm yết, hoặc tên văn bản.
+4. Chất liệu: ảnh công trình thật (đã xin đồng ý?), ảnh hãng (chụp ở đâu?), câu nói chủ nhà (đã đồng ý?), hay không có ảnh?
+5. Lời mời: vuốt xem, nhắn từ khoá, gọi Hotline hay đặt lịch khảo sát; ưu đãi thì ghi hạn và điều kiện.
+
+14.2 Chọn khuôn theo mã
+-----------------------
+
+[Hình: Bảng khuôn visual — xem file assets/23_bang_khuon_visual.png]
+
+  - Nội dung | Khuôn chính | Phương án 2
+  - Kiến thức, câu hỏi khách hay hỏi | K1 | A2
+  - Tiết kiệm bằng một con số | T1 | S3
+  - Bảo hành, độ bền | S1 | P3
+  - Chính sách, giá điện, giờ cao điểm | S2 | S4
+  - Công trình thật và câu nói chủ nhà | C1 | A2
+  - Ưu đãi | U1 (không ảnh) | A1 (có ảnh kỹ thuật)
+  - Sản phẩm: một thiết bị · bộ đôi · thông số · ảnh lắp đặt của hãng | P1 · P2 · P3 · P4 | –
+  - Story: mất điện, buổi tối · ảnh thật | ST1 · ST2 | –
+  - Video: hỏi đáp · con số · kỹ thuật tại nhà | Y1 + R1 · Y2 · Y3 + R2 | –
+
+Mỗi đề xuất gồm khuôn chính, phương án 2, lý do, hai lựa chọn tiêu đề, nguồn con số, ảnh nên dùng và lời mời. Khuôn dựng sẵn ở thư mục templates/visual (SVG chỉnh được). Sau đó kiểm nhịp feed theo mục 8.5.
+
+14.3 Duyệt
+----------
 
 Checklist 9 điểm trước khi đăng, in:
 

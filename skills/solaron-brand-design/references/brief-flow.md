@@ -1,0 +1,90 @@
+# Quy trình hỏi đáp brief → đề xuất khuôn visual
+
+Dùng mỗi khi đội content/marketing nhờ làm **ảnh, bài social, story, thumbnail, bìa video**. Mục tiêu: hỏi ít nhất, đề xuất được ngay 2–3 khuôn đúng nội dung, đúng bản sắc, đúng chuẩn thương hiệu.
+
+Bảng khuôn có ảnh mẫu: `../assets/formats/00_bang_khuon_visual.png` (từng khuôn: `../assets/formats/<MÃ>.png`). File dựng chỉnh được: `/templates/visual/<MÃ>_<tên>.svg` ở gốc repo.
+
+## Nguyên tắc
+
+1. **Brief đủ thì không hỏi**: có mục tiêu, kênh, thông điệp, chất liệu → đề xuất luôn.
+2. **Thiếu thì hỏi một lượt, tối đa 5 câu**, mỗi câu kèm lựa chọn sẵn để người hỏi chỉ cần chọn. Không hỏi lại điều đã có trong tin nhắn.
+3. **Luôn đề xuất 2–3 mã khuôn**, một khuôn chính và một phương án thay thế, nói rõ vì sao chọn và kèm ảnh mẫu.
+4. Brief vi phạm luật thương hiệu (ví dụ ghi “Zalo”, hứa tiết kiệm 100%, ảnh AI cho công trình, giá không ghi niêm yết hay ước tính) → **nói rõ luật nào và đưa cách làm đúng** trước khi dựng.
+
+## Bước 1 – Năm câu hỏi brief
+
+| # | Câu hỏi | Lựa chọn gợi ý | Mặc định nếu không trả lời |
+|---|---|---|---|
+| 1 | Bài này để làm gì? | Kiến thức · Tiết kiệm (con số) · Công trình thật · Ưu đãi · Sản phẩm · Chính sách / giá điện · Video | – (bắt buộc) |
+| 2 | Đăng ở đâu, khổ nào? | Facebook feed 4:5 · Zalo OA vuông · Story/Reels 9:16 · Thumbnail YouTube · Bìa Shorts/Reels · In ấn · Web | Facebook feed 1080 × 1350 |
+| 3 | Thông điệp chính một câu, có con số không? Nguồn số? | Số tiết kiệm → “ước tính” + quy mô hệ · Giá → “niêm yết, đã gồm VAT” · Chính sách → tên văn bản | Không có số |
+| 4 | Có chất liệu gì? | Ảnh công trình thật (đã xin đồng ý?) · Ảnh hãng FoxESS/Growatt · Câu nói của chủ nhà (đã đồng ý?) · Không có ảnh | Không có ảnh → khuôn khối màu |
+| 5 | Muốn khách làm gì sau khi xem? Hạn, điều kiện? | Vuốt xem · Nhắn từ khoá · Gọi Hotline · Đặt lịch khảo sát | “Gọi Hotline 056 395 9999” |
+
+Hỏi thêm khi cần: thuộc series nào, số thứ tự (#1, 1/5…); hạn đăng; ba bài gần nhất trên trang đã dùng khuôn gì (để giữ nhịp feed).
+
+## Bước 2 – Chọn khuôn theo nội dung
+
+| Nội dung | Dấu hiệu trong brief | Khuôn chính | Phương án 2 | Nền |
+|---|---|---|---|---|
+| Kiến thức, câu hỏi khách hay hỏi | “vì sao”, “có nên”, “bao lâu”, nhiều ý | **K1** bìa carousel | A2 (nếu có ảnh thật) | Mint |
+| Tiết kiệm bằng một con số | “tiết kiệm X triệu”, hoá đơn | **T1** | S3 (có ảnh gia đình) | Navy / Trắng |
+| Bảo hành, độ bền | “10 năm”, “chu kỳ sạc” | **S1** | P3 | Sun Gold |
+| Chính sách, giá điện, giờ cao điểm | nghị định, % bán lên lưới, đ/kWh | **S2** | S4 | Navy |
+| Công trình thật + câu nói chủ nhà | có ảnh công trình và câu nói đã được đồng ý | **C1** | A2 | Sand |
+| Ưu đãi | giảm giá, miễn phí khảo sát, có hạn | **U1** (không ảnh) | A1 (có ảnh kỹ thuật) | Trắng / Sun Gold |
+| Một thiết bị | tên model, giá | **P1** | P3 | Trắng |
+| Combo inverter + pin | gói, bộ đôi | **P2** | P1 | Mint |
+| Một thông số kỹ thuật nổi bật | kWh, xếp chồng, mở rộng | **P3** | S2 | Navy |
+| Ảnh lắp đặt của hãng | ảnh FoxESS/Growatt ở nước ngoài | **P4** (ghi nơi chụp) | P1 | Sand |
+| Mất điện, buổi tối, story nhắc nhở | story, buổi tối, cúp điện | **ST1** | ST2 | Midnight |
+| Story có ảnh thật | ảnh dọc mái, công trình | **ST2** | R1 | Navy |
+| Video hỏi đáp | series “Hỏi đáp mái nhà” | **Y1** + **R1** | – | Navy |
+| Video con số, tiết kiệm | “3,2 triệu”, tính thật | **Y2** | Y1 | Navy |
+| Video kỹ thuật tại nhà | tủ điện, khảo sát | **Y3** + **R2** | – | Sun Gold |
+
+In ấn (danh thiếp, báo giá, biển công trình, đồng phục) → `print.md`. Web, landing page → `web.md`.
+
+## Bước 3 – Kiểm nhịp feed
+
+- Không đặt hai bài cùng khuôn, cùng màu nền cạnh nhau, kể cả theo hàng dọc.
+- Cứ ba bài liền nhau có ít nhất một bài công trình thật (C1, A1, A2, ST2).
+- Bài ưu đãi và bài nền Sun Gold: mỗi loại tối đa một trên ba bài.
+
+## Bước 4 – Trả lời đề xuất (mẫu)
+
+```
+Đề xuất: [MÃ] [tên khuôn]  ·  Phương án 2: [MÃ]
+Vì: [một câu: nội dung + chất liệu + kênh khớp với khuôn này]
+Khổ: [1080 × 1350]  ·  Nền: [màu]
+Tiêu đề (Be Vietnam Pro 800, < 10 chữ, ≤ 4 dòng):
+  1) …   2) …
+Dòng phụ (≤ 3 dòng): …
+Con số + nguồn: … (“ước tính, hệ khoảng 11 kWp” / “giá niêm yết, đã gồm VAT” / tên văn bản)
+Ảnh: [ảnh thật nào / ảnh hãng ghi nơi chụp / không ảnh]
+Lời mời (một câu, không vẽ nút): …
+Chân bài: logo + “Hotline 056 395 9999”
+Lưu ý thương hiệu: [nếu có]
+```
+
+Kèm ảnh mẫu khuôn (`assets/formats/<MÃ>.png`). Khi người dùng chốt → dựng từ `templates/visual/<MÃ>_…svg`.
+
+## Bước 5 – Dựng và kiểm
+
+1. Mở SVG khuôn (Figma, Illustrator, Inkscape; hoặc sửa thẳng file), thay chữ và ảnh. Giữ lề 80 px, chân bài, vị trí logo.
+2. Tiêu đề quá dài thì **cắt chữ**, không thu cỡ dưới 92 px (feed) và không khép chữ quá −0,01 em.
+3. Xuất PNG đúng khổ (1080 px trở lên), soi dấu ư, ơ, dấu chồng ở cỡ thật.
+4. Chạy `scripts/brand_lint.py <file.svg>`; soát `checklist.md`.
+5. Gửi duyệt kèm mã khuôn và nguồn của từng con số.
+
+## Ví dụ hỏi đáp
+
+**Brief đủ:** “Bài FB: nhà anh Tuấn ở Thủ Đức, ảnh mái + inverter, anh nói ‘cúp điện cả khu nhà mình vẫn bình thường’, đã đồng ý đăng.”
+→ Không hỏi. Đề xuất **C1** (công trình thật, nền Sand), phương án 2 **A2**. Tiêu đề lấy nguyên câu nói; dòng phụ “Biệt thự 3 tầng · 11 kWp, pin 15 kWh”.
+
+**Brief thiếu:** “Làm cái ảnh khuyến mãi tháng 12.”
+→ Hỏi một lượt: (1) ưu đãi cụ thể là gì, hạn và điều kiện? (2) đăng ở đâu (FB feed / story / Zalo)? (3) có ảnh kỹ thuật thật không? (4) khách cần làm gì: gọi hotline hay nhắn từ khoá?
+→ Có ảnh kỹ thuật → **A1**; không ảnh → **U1**. Nhắc: ưu đãi phải ghi hạn và điều kiện; ba bài gần nhất đã có bài vàng thì chọn U1 nền trắng.
+
+**Brief vi phạm:** “Ghi to ‘Tiết kiệm 100% tiền điện, Zalo 0563959999’.”
+→ Báo luật: không hứa 100%, số tiết kiệm ghi “ước tính” kèm quy mô hệ; liên hệ viết “Hotline 056 395 9999”. Đề xuất **T1** với “~3,2 triệu mỗi tháng, ước tính cho hệ khoảng 11 kWp”.

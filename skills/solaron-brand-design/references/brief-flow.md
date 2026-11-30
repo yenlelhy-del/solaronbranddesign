@@ -16,7 +16,7 @@ Bảng khuôn có ảnh mẫu: `../assets/formats/00_bang_khuon_visual.png` (t�
 | # | Câu hỏi | Lựa chọn gợi ý | Mặc định nếu không trả lời |
 |---|---|---|---|
 | 1 | Bài này để làm gì? | Kiến thức · Tiết kiệm (con số) · Công trình thật · Ưu đãi · Sản phẩm · Chính sách / giá điện · Video | – (bắt buộc) |
-| 2 | Đăng ở đâu, khổ nào? | Facebook feed 4:5 · Zalo OA vuông · Story/Reels 9:16 · Thumbnail YouTube · Bìa Shorts/Reels · In ấn · Web | Facebook feed 1080 × 1350 |
+| 2 | Đăng ở đâu, khổ nào? | Facebook feed 4:5 · Ảnh vuông (Zalo OA, Facebook) · Bài nhiều ảnh / album · Story 9:16 · Thumbnail YouTube · Bìa Shorts/Reels · In ấn · Web | Facebook feed 1080 × 1350 |
 | 3 | Thông điệp chính một câu, có con số không? Nguồn số? | Số tiết kiệm → “ước tính” + quy mô hệ · Giá → “niêm yết, đã gồm VAT” · Chính sách → tên văn bản | Không có số |
 | 4 | Có chất liệu gì? | Ảnh công trình thật (đã xin đồng ý?) · Ảnh hãng FoxESS/Growatt · Câu nói của chủ nhà (đã đồng ý?) · Không có ảnh | Không có ảnh → khuôn khối màu |
 | 5 | Muốn khách làm gì sau khi xem? Hạn, điều kiện? | Vuốt xem · Nhắn từ khoá · Gọi Hotline · Đặt lịch khảo sát | “Gọi Hotline 056 395 9999” |
@@ -37,18 +37,32 @@ Hỏi thêm khi cần: thuộc series nào, số thứ tự (#1, 1/5…); hạn 
 | Combo inverter + pin | gói, bộ đôi | **P2** | P1 | Mint |
 | Một thông số kỹ thuật nổi bật | kWh, xếp chồng, mở rộng | **P3** | S2 | Navy |
 | Ảnh lắp đặt của hãng | ảnh FoxESS/Growatt ở nước ngoài | **P4** (ghi nơi chụp) | P1 | Sand |
-| Mất điện, buổi tối, story nhắc nhở | story, buổi tối, cúp điện | **ST1** | ST2 | Midnight |
+| Mất điện, buổi tối, story nhắc nhở | story, buổi tối, cúp điện | **ST1** | ST3 | Midnight |
 | Story có ảnh thật | ảnh dọc mái, công trình | **ST2** | R1 | Navy |
-| Video hỏi đáp | series “Hỏi đáp mái nhà” | **Y1** + **R1** | – | Navy |
+| Story nhẹ nhàng, cao cấp (kiến thức, câu nói ngắn) | “tinh tế”, nền sáng, khách biệt thự | **ST3** trắng tối giản | ST4 | Trắng |
+| Story con số tiết kiệm | số tiền, kWh | **ST4** Sand + ảnh vòm | ST1 | Sand |
+| Video hỏi đáp | series “Hỏi đáp mái nhà” | **Y1** + **R1** | R3 (nền sáng) | Navy / Trắng |
 | Video con số, tiết kiệm | “3,2 triệu”, tính thật | **Y2** | Y1 | Navy |
-| Video kỹ thuật tại nhà | tủ điện, khảo sát | **Y3** + **R2** | – | Sun Gold |
+| Video kỹ thuật tại nhà | tủ điện, khảo sát | **Y3** + **R2** | R4 (Mint, ảnh tròn) | Sun Gold / Mint |
+| Bìa Reels/Shorts cần sáng, sạch, nổi giữa feed tối | nền sáng, người thật, candid | **R3** trắng khung ảnh | R4 | Trắng / Mint |
+| Ảnh vuông cho Zalo OA, Facebook vuông | “Zalo”, “vuông”, 1:1 | bản vuông của khuôn 4:5: K1 → **Q1** · T1 → **Q2** · C1 → **Q3** · U1 → **Q4** | – | như bản 4:5 |
+| Series ảnh công trình thực tế, nhiều ảnh trong một bài | 3–5 ảnh một công trình | 3 ảnh dọc → **G1** · 4 ảnh → **G2** · đủ 5 cảnh → **G3** | album (> 5 ảnh) | ảnh bìa Sand/Trắng |
 
 In ấn (danh thiếp, báo giá, biển công trình, đồng phục) → `print.md`. Web, landing page → `web.md`.
+
+## Bài nhiều ảnh (G1–G3) trên Facebook
+
+- Cả bộ dùng **một khổ**: Facebook xếp lưới theo số ảnh và hướng của **ảnh đầu tiên**, rồi cắt giữa từng ô. Trộn ảnh dọc, ngang, vuông thì lưới lệch.
+- **Ảnh đầu là bìa**: ảnh toàn cảnh + khối chữ (nhãn, tiêu đề ≤ 2 dòng, quy mô hệ) + chân bài. Đa số người xem chỉ thấy ảnh đầu.
+- Các ảnh sau: ảnh tràn khung, **một nhãn trắng** góc dưới trái chứa logo và “n/N · tên cảnh”. Chủ thể đặt giữa khung vì ô bị cắt giữa.
+- Thứ tự theo 5 cảnh bắt buộc (mục 7 manual): toàn cảnh mái → cận tấm pin → inverter và pin → kỹ thuật làm việc → gia đình buổi tối.
+- Lưới bài chỉ hiện tối đa 5 ô, ảnh thứ 6 trở đi bị gộp “+N”. Công trình nhiều ảnh hơn → đăng **album**, dùng G3 làm 5 ảnh đầu.
+- Ảnh phải là ảnh thật của đúng công trình, chủ nhà đã đồng ý. Không trộn ảnh hãng vào series công trình SolarOn.
 
 ## Bước 3 – Kiểm nhịp feed
 
 - Không đặt hai bài cùng khuôn, cùng màu nền cạnh nhau, kể cả theo hàng dọc.
-- Cứ ba bài liền nhau có ít nhất một bài công trình thật (C1, A1, A2, ST2).
+- Cứ ba bài liền nhau có ít nhất một bài công trình thật (C1, Q3, A1, A2, ST2, G1–G3).
 - Bài ưu đãi và bài nền Sun Gold: mỗi loại tối đa một trên ba bài.
 
 ## Bước 4 – Trả lời đề xuất (mẫu)

@@ -9,7 +9,7 @@ Repo này là **nguồn chuẩn duy nhất** của thương hiệu SolarOn (Bran
 | Đọc quy chuẩn đầy đủ | `guideline/SolarOn_Brand_Guideline_Manual_2027_ngang.pdf` (hoặc bản dọc) |
 | Logo, icon, favicon | `logo/` – chỉ dùng file gốc, không vẽ lại, không gõ bằng font |
 | Font | `fonts/1_Be_Vietnam_Pro` – **font duy nhất** của thương hiệu |
-| Khuôn bài, story, thumbnail dựng sẵn | `templates/visual/` – xem `00_bang_khuon_visual.png` |
+| 32 khuôn dựng sẵn: bài 4:5, vuông, nhiều ảnh, story, bìa Reels, thumbnail | `templates/visual/` – xem `00_bang_khuon_visual.png` |
 | Mẫu brief | `templates/BRIEF_MAU.md` |
 | Màu, cỡ chữ cho dev | `tokens/tokens.json`, `tokens/brand.css` |
 
@@ -35,6 +35,8 @@ Trong Project “SolarOn & EliteID” (hoặc Claude Code mở repo này), Claud
 - “Đề xuất visual cho bài công trình nhà anh Tuấn, có 5 ảnh, anh đồng ý trích câu ‘cúp điện cả khu nhà mình vẫn bình thường’.”
 - “Thumbnail YouTube cho video Hỏi đáp mái nhà #4: mái tôn có lắp được không.”
 - “Ba bài gần nhất là T1, K1, U1 – bài tiếp theo nên dùng khuôn nào?”
+- “Có 5 ảnh công trình nhà chị Lan ở Long Biên, làm bài nhiều ảnh cho Facebook.”
+- “Làm bản vuông cho Zalo OA của bài tiết kiệm vừa rồi.”
 - “Duyệt giúp ảnh này theo chuẩn thương hiệu” (gửi kèm ảnh).
 
 Khi brief trái quy chuẩn, Claude sẽ nói rõ luật nào và đưa cách làm đúng.

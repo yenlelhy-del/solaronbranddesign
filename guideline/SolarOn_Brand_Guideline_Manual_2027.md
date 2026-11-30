@@ -567,7 +567,12 @@ Brief đủ thì đề xuất ngay. Thiếu thì hỏi **một lượt, tối đ
 | Ưu đãi | U1 (không ảnh) | A1 (có ảnh kỹ thuật) |
 | Sản phẩm: một thiết bị · bộ đôi · thông số · ảnh lắp đặt của hãng | P1 · P2 · P3 · P4 | – |
 | Story: mất điện, buổi tối · ảnh thật | ST1 · ST2 | – |
-| Video: hỏi đáp · con số · kỹ thuật tại nhà | Y1 + R1 · Y2 · Y3 + R2 | – |
+| Story nền sáng, cao cấp: tối giản · con số | ST3 · ST4 | – |
+| Video: hỏi đáp · con số · kỹ thuật tại nhà | Y1 + R1 · Y2 · Y3 + R2 | R3 · R4 (bìa nền sáng) |
+| Ảnh vuông Zalo OA, Facebook (bản vuông của K1, T1, C1, U1) | Q1 · Q2 · Q3 · Q4 | – |
+| Series ảnh công trình nhiều ảnh: 3 dọc · 4 vuông · 5 cảnh | G1 · G2 · G3 | Album khi hơn 5 ảnh |
+
+Bài nhiều ảnh: cả bộ cùng một khổ, ảnh đầu là bìa có tiêu đề; các ảnh sau tràn khung, một nhãn trắng “n/N · tên cảnh”, chủ thể đặt giữa vì Facebook cắt giữa từng ô.
 
 Mỗi đề xuất gồm khuôn chính, phương án 2, lý do, hai lựa chọn tiêu đề, nguồn con số, ảnh nên dùng và lời mời. Khuôn dựng sẵn ở thư mục `templates/visual` (SVG chỉnh được). Sau đó kiểm nhịp feed theo mục 8.5.
 

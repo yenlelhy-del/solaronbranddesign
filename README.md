@@ -14,7 +14,7 @@ Nguồn chuẩn duy nhất cho nhận diện thương hiệu **SolarOn** (điệ
 | `guideline/` | Manual 2027: PDF (bàn giao), `.md`, `.txt`, 23 bảng minh hoạ độ phân giải cao |
 | `logo/` | Bộ logo chính thức: `01_Logo`, `02_Logo_kem_mo_ta`, `03_Icon` + `Favicon` – SVG, PDF, EPS, PNG nền trong suốt 1000/3000/6000 px |
 | `fonts/` | Be Vietnam Pro (18 file), giấy phép OFL, hướng dẫn cài – font duy nhất của thương hiệu |
-| `templates/` | **21 khuôn visual dựng sẵn** theo mã (K1, T1, C1, U1, S1–S4, A1–A2, P1–P4, ST1–2, R1–2, Y1–3) – SVG chỉnh được + ảnh mẫu; `BRIEF_MAU.md` |
+| `templates/` | **32 khuôn visual dựng sẵn** theo mã (K1, T1, C1, U1, S1–S4, A1–A2, P1–P4, ST1–4, R1–4, Q1–4, G1–3, Y1–3) – SVG chỉnh được + ảnh mẫu; `BRIEF_MAU.md` |
 | `tokens/` | `tokens.json` (màu, cặp tương phản, font, cỡ chữ, logo, khổ), `brand.css` (biến CSS + luật nền tảng) |
 | `skills/solaron-brand-design/` | **Skill thiết kế** cho Claude và agent: `SKILL.md`, `references/` theo từng hạng mục (gồm `brief-flow.md`: hỏi đáp brief và chọn khuôn), `assets/` (logo SVG, vòng nút nguồn, ảnh mẫu khuôn `formats/`), `scripts/` (lint, tương phản, vòng nút nguồn) |
 | `web/` | Mã tham chiếu áp guideline lên solaron.vn (`brand2027_reference.py`) |

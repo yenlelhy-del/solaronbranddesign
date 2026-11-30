@@ -7,6 +7,8 @@ Nguồn chuẩn duy nhất cho nhận diện thương hiệu **SolarOn** (điệ
 
 > **Đội marketing bắt đầu ở đây:** [`HUONG_DAN_MARKETING.md`](HUONG_DAN_MARKETING.md) – quy trình brief → hỏi đáp → chọn khuôn → dựng → duyệt, cách nhờ Claude, 10 điều bài nào cũng phải đúng.
 >
+> **Cài cho Claude cá nhân:** [`HUONG_DAN_CLAUDE.md`](HUONG_DAN_CLAUDE.md) – cài skill (`claude/solaron-brand-design.zip`), tạo Project nối GitHub.
+>
 > **Muốn sửa hoặc thêm gì:** gửi yêu cầu thay đổi theo [`HUONG_DAN_GUI_THAY_DOI.md`](HUONG_DAN_GUI_THAY_DOI.md) – chủ thương hiệu duyệt mới vào bản chuẩn.
 
 ## Có gì trong repo

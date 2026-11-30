@@ -1,6 +1,6 @@
 ---
 name: solaron-brand-design
-description: Thiết kế và đề xuất visual cho mọi ấn phẩm SolarOn đúng Brand Guideline 2027 – hỏi đáp brief, chọn khuôn theo mã (K1–K4, T1, C1, U1, S1–S4, A1–A2, B1–B2, E1–E3, H1–H2, P1–P4, ST1–4, R1–4, Q1–4, G1–3, AD1, Y1–3), logo chữ thường solaron, màu, font Be Vietnam Pro, social, video, website, in ấn. Dùng khi đội content/marketing nhờ làm, đề xuất hoặc duyệt bất kỳ ảnh, bài, thiết kế, trang web nào mang thương hiệu SolarOn.
+description: Thiết kế, đề xuất, duyệt visual SolarOn theo Brand Guideline 2027: hỏi đáp brief, chọn khuôn theo mã, logo, màu, font Be Vietnam Pro cho social, quảng cáo, video, web, in ấn.
 ---
 
 # SolarOn – Brand Design Skill (Guideline 2027 v1.2)

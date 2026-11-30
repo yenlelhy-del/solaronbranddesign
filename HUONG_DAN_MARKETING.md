@@ -20,6 +20,8 @@ Brief  →  Claude hỏi lại (nếu thiếu, ≤ 5 câu)  →  Đề xuất 2�
       →  Chốt khuôn  →  Dựng từ templates/visual  →  Tự kiểm (checklist)  →  Duyệt  →  Đăng
 ```
 
+**Cài Claude trước khi bắt đầu:** làm theo [`HUONG_DAN_CLAUDE.md`](HUONG_DAN_CLAUDE.md) (cài skill SolarOn, tạo Project nối GitHub).
+
 1. **Brief**: điền `templates/BRIEF_MAU.md`, hoặc nhắn một câu tự nhiên cho Claude.
 2. **Hỏi đáp**: thiếu thông tin thì Claude hỏi một lượt, tối đa 5 câu, có lựa chọn sẵn để chọn nhanh.
 3. **Đề xuất**: Claude trả về khuôn chính, phương án 2, lý do, khổ, nền, hai lựa chọn tiêu đề, nguồn con số, ảnh nên dùng, lời mời.

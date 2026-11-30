@@ -563,6 +563,7 @@ Brief đủ thì đề xuất ngay. Thiếu thì hỏi một lượt, tối đa 
   - Kiến thức, câu hỏi khách hay hỏi (carousel: bìa · trang trong · trang kết) | K1 · K2, K3 · K4 | A2
   - Tiết kiệm bằng một con số | T1 | S3
   - Hoá đơn thật trước / sau khi lắp (chủ nhà đồng ý) | B1 (4:5) · B2 (vuông) | T1
+  - Đánh giá của khách: ảnh khách · ảnh dự án + thông số · cả hai (ảnh, lời, số thật, khách đồng ý bằng văn bản) | E1 · E2 · E3 | C1
   - Trả lời câu hỏi trong bình luận | H1 (vuông) · H2 (4:5) | K1
   - Quảng cáo Meta: một thông điệp, bốn khổ 1:1, 4:5, 9:16, 1.91:1 | AD1 | –
   - Bảo hành, độ bền | S1 | P3

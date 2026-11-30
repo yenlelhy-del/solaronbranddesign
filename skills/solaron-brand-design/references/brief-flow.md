@@ -30,6 +30,7 @@ Hỏi thêm khi cần: thuộc series nào, số thứ tự (#1, 1/5…); hạn 
 | Kiến thức, câu hỏi khách hay hỏi | “vì sao”, “có nên”, “bao lâu”, nhiều ý | **K1** bìa carousel + **K2/K3** trang trong (chữ / có ảnh) + **K4** trang kết | A2 (nếu có ảnh thật) | Mint |
 | Tiết kiệm bằng một con số | “tiết kiệm X triệu” | **T1** | S3 (có ảnh gia đình) | Navy / Trắng |
 | Hoá đơn điện trước / sau khi lắp | có hoá đơn thật hai kỳ cùng tháng, chủ nhà đồng ý | **B1** (4:5) · **B2** (vuông) | T1 (nếu chỉ có số ước tính) | Trắng |
+| Đánh giá của khách (testimonial) | câu nói thật của khách, ảnh khách, số liệu hệ | có ảnh khách → **E1** · có ảnh dự án + số liệu → **E2** · có cả hai → **E3** | C1 (chỉ ảnh công trình + câu nói) | Sand · Cloud · Trắng |
 | Trả lời câu hỏi trong bình luận | câu hỏi thật của khách | **H1** (vuông, đăng trả lời) · **H2** (4:5, đăng bài) | K1 (khi cần nhiều ý) | Trắng |
 | Quảng cáo trả phí Meta | “chạy ads”, ngân sách, nhiều vị trí | **AD1** bộ 4 khổ một thông điệp | – | Trắng / ảnh |
 | Bảo hành, độ bền | “10 năm”, “chu kỳ sạc” | **S1** | P3 | Sun Gold |
@@ -66,6 +67,14 @@ In ấn (danh thiếp, báo giá, biển công trình, đồng phục) → `prin
 - Ghi quy mô hệ và pin; con số chênh lệch là **một** điểm nhấn Sun Gold duy nhất.
 - Không có hoá đơn thật → dùng T1 với số “ước tính”.
 
+## Đánh giá của khách (E1–E3)
+
+- Chọn theo chất liệu: **E1** ảnh khách cỡ lớn + câu nói · **E2** ảnh dự án + 2–4 thông số (kWp, kWh pin, sản lượng tháng, tiết kiệm) · **E3** ảnh dự án + chân dung tròn + câu nói + 3 thông số.
+- Ảnh khách, câu nói, số liệu đều **thật**; khách đồng ý bằng văn bản (tin nhắn lưu lại) cho cả ảnh, tên và số. Không dùng ảnh mẫu, ảnh dựng hay ảnh AI làm “khách”.
+- Câu nói giữ đúng lời khách, chỉ sửa chính tả, ≤ 2 dòng; tên ghi “Anh/Chị + tên”, khu vực đến quận/huyện, không ghi địa chỉ, số điện thoại.
+- Số liệu ghi nguồn: “đo trên ứng dụng giám sát, tháng …” hoặc “ước tính theo hoá đơn”; tiết kiệm là **một** điểm nhấn Sun Gold.
+- Không gắn sao chấm điểm tự đặt; chỉ trích đánh giá có sẵn trên trang khi chụp nguyên văn.
+
 ## Bài nhiều ảnh (G1–G3) trên Facebook
 
 - Cả bộ dùng **một khổ**: Facebook xếp lưới theo số ảnh và hướng của **ảnh đầu tiên**, rồi cắt giữa từng ô. Trộn ảnh dọc, ngang, vuông thì lưới lệch.
@@ -78,7 +87,7 @@ In ấn (danh thiếp, báo giá, biển công trình, đồng phục) → `prin
 ## Bước 3 – Kiểm nhịp feed
 
 - Không đặt hai bài cùng khuôn, cùng màu nền cạnh nhau, kể cả theo hàng dọc.
-- Cứ ba bài liền nhau có ít nhất một bài công trình thật (C1, Q3, A1, A2, ST2, G1–G3).
+- Cứ ba bài liền nhau có ít nhất một bài công trình thật (C1, Q3, A1, A2, ST2, G1–G3, B1–B2, E1–E3).
 - Bài ưu đãi và bài nền Sun Gold: mỗi loại tối đa một trên ba bài.
 
 ## Bước 4 – Trả lời đề xuất (mẫu)

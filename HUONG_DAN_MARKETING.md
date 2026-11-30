@@ -9,7 +9,7 @@ Repo này là **nguồn chuẩn duy nhất** của thương hiệu SolarOn (Bran
 | Đọc quy chuẩn đầy đủ | `guideline/SolarOn_Brand_Guideline_Manual_2027_ngang.pdf` (hoặc bản dọc) |
 | Logo, icon, favicon | `logo/` – chỉ dùng file gốc, không vẽ lại, không gõ bằng font |
 | Font | `fonts/1_Be_Vietnam_Pro` – **font duy nhất** của thương hiệu |
-| 40 khuôn dựng sẵn: bài 4:5, carousel, vuông, nhiều ảnh, hoá đơn trước/sau, hỏi đáp bình luận, quảng cáo Meta, story, bìa Reels, thumbnail | `templates/visual/` – xem `00_bang_khuon_visual.png` |
+| 43 khuôn dựng sẵn: bài 4:5, carousel, đánh giá của khách, vuông, nhiều ảnh, hoá đơn trước/sau, hỏi đáp bình luận, quảng cáo Meta, story, bìa Reels, thumbnail | `templates/visual/` – xem `00_bang_khuon_visual.png` |
 | Mẫu brief | `templates/BRIEF_MAU.md` |
 | Màu, cỡ chữ cho dev | `tokens/tokens.json`, `tokens/brand.css` |
 

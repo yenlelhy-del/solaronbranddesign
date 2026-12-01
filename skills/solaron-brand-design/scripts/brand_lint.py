@@ -11,6 +11,8 @@ RULES = [
     # (mức, mã, regex, thông báo)
     ('LỖI', 'ten-thuong-hieu', r'(?<![\w/.\-])(SOLARON|Solaron|Solar On)(?![\w.\-])',
      'Trong văn bản viết “SolarOn” (logo mới là hình chữ thường).'),
+    ('LỖI', 'thong-tin-eliteid', r'(?i)eliteid|elite\s+industrial|0317379595|Mộc Gia',
+     'Nội dung SolarOn không hiển thị thông tin EliteID (tên, tên pháp nhân, địa chỉ, MST, email @eliteid) – chỉ ghi Hotline 056 395 9999 và solaron.vn.'),
     ('LỖI', 'zalo', r'Zalo\s*:?\s*0\d{2}', 'Không ghi “Zalo” cạnh số – viết “Hotline 056 395 9999”.'),
     ('LỖI', 'gradient', r'(linear|radial|conic)-gradient\((?![^)]*transparent\s+\d+%\s*,\s*var\(--so-gold)',
      'Không gradient (ngoại lệ duy nhất: vệt bút dạ Sun Gold sau con số).'),

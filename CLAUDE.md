@@ -8,4 +8,4 @@ Repo là nguồn chuẩn nhận diện thương hiệu SolarOn. Mọi việc thi
 4. Chạy `scripts/brand_lint.py` và soi ảnh xuất ra ở cỡ thật (dấu tiếng Việt) trước khi bàn giao.
 
 Không sửa `guideline/*.pdf` và `logo/` trừ khi chủ thương hiệu yêu cầu; thay đổi quy tắc phải cập nhật cả manual (`.md`, `.txt`, `.pdf`), `tokens/` và `SKILL.md` cho khớp.
-Không nhắc tới bất kỳ thương hiệu/đơn vị nào khác ngoài SolarOn, EliteID (phân phối), FoxESS, Growatt.
+Không nhắc tới bất kỳ thương hiệu/đơn vị nào khác ngoài SolarOn, FoxESS, Growatt. Không hiển thị bất kỳ thông tin nào của EliteID (tên EliteID, tên pháp nhân, địa chỉ, MST, email @eliteid) trên nội dung SolarOn – chân trang, báo giá, tài liệu, chữ ký email chỉ ghi Hotline 056 395 9999 và solaron.vn.

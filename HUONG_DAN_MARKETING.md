@@ -49,7 +49,7 @@ Khi brief trái quy chuẩn, Claude sẽ nói rõ luật nào và đưa cách l�
 
 1. Logo chữ thường `solaron` từ file gốc. Trong câu chữ viết **SolarOn**.
 2. Không thêm dòng “ĐIỆN MẶT TRỜI · PIN LƯU TRỮ” dưới logo, trừ khi chủ thương hiệu yêu cầu.
-3. Liên hệ ghi **“Hotline 056 395 9999”**, không ghi “Zalo”.
+3. Liên hệ ghi **“Hotline 056 395 9999”**, không ghi “Zalo”. **Không hiển thị thông tin EliteID** (tên, tên pháp nhân, địa chỉ, MST, email @eliteid).
 4. Chỉ dùng font **Be Vietnam Pro**. Tiêu đề đậm 800, dưới 10 chữ.
 5. Xanh Tropical Green không làm chữ trên nền sáng; nút xanh thì chữ Navy.
 6. Không gradient, đổ bóng, phát sáng.

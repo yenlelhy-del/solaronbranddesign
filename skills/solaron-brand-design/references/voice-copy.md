@@ -7,7 +7,8 @@ SolarOn là thương hiệu **bán lẻ** hệ điện mặt trời và pin lưu
 - Giai đoạn 1: hộ gia đình, ưu tiên biệt thự và nhà liền kề cao cấp ở khu đô thị.
 - Giai đoạn 2: hộ kinh doanh (cửa hàng, xưởng nhỏ, homestay).
 - Thiết bị chính hãng **FoxESS** (dòng cao cấp, bảo hành 10 năm) và **Growatt** (tối ưu chi phí).
-- Phân phối cho đại lý do **EliteID** đảm nhận. Mọi tài liệu dành cho khách cuối mang tên SolarOn.
+- Kênh đại lý là kênh riêng, không thuộc nội dung SolarOn. Mọi tài liệu dành cho khách cuối mang tên SolarOn.
+- **Không hiển thị bất kỳ thông tin nào của EliteID (tên EliteID, tên pháp nhân, địa chỉ, MST, email @eliteid) trên nội dung SolarOn** – chân trang, báo giá, tài liệu, chữ ký email chỉ ghi Hotline 056 395 9999 và solaron.vn.
 
 ### 1.2 Lời hứa thương hiệu
 

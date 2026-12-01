@@ -67,7 +67,8 @@ SolarOn là thương hiệu **bán lẻ** hệ điện mặt trời và pin lưu
 - Giai đoạn 1: hộ gia đình, ưu tiên biệt thự và nhà liền kề cao cấp ở khu đô thị.
 - Giai đoạn 2: hộ kinh doanh (cửa hàng, xưởng nhỏ, homestay).
 - Thiết bị chính hãng **FoxESS** (dòng cao cấp, bảo hành 10 năm) và **Growatt** (tối ưu chi phí).
-- Phân phối cho đại lý do **EliteID** đảm nhận. Mọi tài liệu dành cho khách cuối mang tên SolarOn.
+- Kênh đại lý là kênh riêng, không thuộc nội dung SolarOn. Mọi tài liệu dành cho khách cuối mang tên SolarOn.
+- **Không hiển thị bất kỳ thông tin nào của EliteID (tên EliteID, tên pháp nhân, địa chỉ, MST, email @eliteid) trên nội dung SolarOn** – chân trang, báo giá, tài liệu, chữ ký email chỉ ghi Hotline 056 395 9999 và solaron.vn.
 
 ### 1.2 Lời hứa thương hiệu
 
@@ -529,7 +530,7 @@ Mỗi loại bài có một màu nền cố định để khách lướt là nh�
 - Mặt trước nền Navy: logo bản nền tối, căn giữa, không dòng mô tả; vòng nút nguồn Navy nhạt cắt mép góc dưới phải.
 - Mặt sau nền trắng: logo màu chính; họ tên Be Vietnam Pro 700; chức danh và liên hệ Be Vietnam Pro 400.
 
-**Chữ ký email:** họ tên, chức danh, logo PNG cao 44 px, hotline, website. Không ảnh nền, không câu trích dẫn, không nhiều màu.
+**Chữ ký email:** họ tên, chức danh, logo PNG cao 44 px, hotline, website – không tên pháp nhân, địa chỉ, MST hay email của EliteID. Không ảnh nền, không câu trích dẫn, không nhiều màu.
 
 **Báo giá A4:**
 
@@ -590,7 +591,7 @@ Mỗi đề xuất gồm khuôn chính, phương án 2, lý do, hai lựa chọn
 2. Màu trong bảng; chữ đạt tương phản tối thiểu.
 3. Chỉ dùng Be Vietnam Pro; soi dấu ư, ơ ở cỡ thật.
 4. Số tiết kiệm ghi “ước tính”; giá ghi niêm yết.
-5. Có “Hotline 056 395 9999”, không ghi Zalo.
+5. Có “Hotline 056 395 9999”, không ghi Zalo; không có thông tin EliteID (tên, tên pháp nhân, địa chỉ, MST, email @eliteid).
 6. Ảnh thật; ảnh hãng ghi nơi chụp; ảnh AI chỉ cho bài chung.
 7. Ưu đãi có thời hạn và điều kiện; chính sách ghi tên văn bản.
 8. Người trong ảnh và chủ nhà đã đồng ý.

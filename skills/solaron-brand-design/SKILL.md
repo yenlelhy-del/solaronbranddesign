@@ -36,7 +36,7 @@ Trường hợp guideline không nói tới: **không tự đặt quy tắc mớ
 1. **Logo luôn là chữ thường `solaron`** (file gốc). Trong văn bản viết **SolarOn** – không SOLARON, Solaron, Solar On.
 2. Chữ **o thứ hai là nút nguồn**. Vạch nguồn chỉ **bằng hoặc nhỉnh hơn x-height** (1,19 X), không bao giờ cao bằng chữ l. Mọi bản trình bày phương án logo phải kèm **dòng kẻ chiều cao** (đỉnh l, đỉnh vạch, x-height, baseline).
 3. **Logo đứng một mình, không kèm dòng mô tả** – kể cả bìa, danh thiếp, biển, đồng phục, slide, ảnh bìa. Dòng mô tả **ĐIỆN MẶT TRỜI · PIN LƯU TRỮ** chỉ dùng khi **chủ thương hiệu yêu cầu** cho ấn phẩm đó (một dòng, dưới logo, rộng đúng bằng logo). Không tự thêm.
-4. Liên hệ: **“Hotline 056 395 9999”** – không bao giờ ghi “Zalo” cạnh số.
+4. Liên hệ: **“Hotline 056 395 9999”** – không bao giờ ghi “Zalo” cạnh số. **Không hiển thị bất kỳ thông tin nào của EliteID** (tên EliteID, tên pháp nhân, địa chỉ, MST, email @eliteid) – chân trang, báo giá, tài liệu, chữ ký email chỉ ghi Hotline và solaron.vn.
 5. **Tropical Green #00CB6E không làm chữ trên nền sáng** → dùng Leaf #007543. Nút xanh thì **chữ Navy**, không chữ trắng.
 6. **Không gradient, đổ bóng, ánh kim, phát sáng** trên logo, nền, khối hero.
 7. **Sun Gold #FFC447** chỉ cho **một** con số hoặc **một** ưu đãi, < 10% diện tích, chữ trên nó chỉ Navy. Trên nền Sun Gold: logo màu chính trong **nhãn trắng bo tròn**, **tối đa một nhãn tròn mỗi khung**.
@@ -54,6 +54,6 @@ Trường hợp guideline không nói tới: **không tự đặt quy tắc mớ
 
 ## Công cụ
 
-- `scripts/brand_lint.py PATH…` – quét HTML/CSS/SVG/MD/TXT tìm vi phạm (SOLARON trong chữ, Zalo, gradient, xanh trên nền sáng, chữ trắng trên nút xanh, dùng Bricolage hoặc font lạ, khép chữ quá −0,01 em, nghiêng tiêu đề).
+- `scripts/brand_lint.py PATH…` – quét HTML/CSS/SVG/MD/TXT tìm vi phạm (SOLARON trong chữ, Zalo, thông tin EliteID, gradient, xanh trên nền sáng, chữ trắng trên nút xanh, dùng Bricolage hoặc font lạ, khép chữ quá −0,01 em, nghiêng tiêu đề).
 - `scripts/contrast_check.py FG BG` – tỷ lệ tương phản WCAG; không tham số = in bảng toàn bộ cặp màu thương hiệu.
 - `scripts/power_ring.py CX CY R COLOR` – xuất `<g>` SVG vòng nút nguồn đúng glyph để chèn vào thiết kế.
